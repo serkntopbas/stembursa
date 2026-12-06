@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Geçmişten Günümüze Bursa'da STEM</title>
+  <title>Bursa STEM Atlası</title>
   <meta name="description" content="Bursa İl Millî Eğitim Müdürlüğü Yenilik ve Eğitim Teknolojileri Hizmetleri Şubesi — Bursa'nın tarihten günümüze bilim, teknoloji, mühendislik ve matematik mirası: etkileşimli 3B incelemeler, etkinlikler ve indirilebilir materyaller.">
-  <meta name="theme-color" content="#1f5c3a">
-  <meta property="og:title" content="Geçmişten Günümüze Bursa'da STEM">
-  <meta property="og:description" content="Bursa'nın STEM mirasını altı izlekte keşfedin: parçalarına ayrılan 3B modeller, kademelere uygun etkinlikler ve PDF materyaller.">
+  <meta name="theme-color" content="#0b3a23">
+  <meta property="og:title" content="Bursa STEM Atlası">
+  <meta property="og:description" content="Bursa'nın STEM mirasını altı temada keşfedin: parçalarına ayrılan 3B modeller, kademelere uygun etkinlikler ve PDF materyaller.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231f5c3a'/%3E%3Cpath d='M18 46V34a14 14 0 0 1 28 0v12' fill='none' stroke='%23e8f2ea' stroke-width='4'/%3E%3Cpath d='M12 46h40' stroke='%23e8f2ea' stroke-width='4'/%3E%3C/svg%3E">
   <style>/* required styles */
@@ -672,7 +672,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}
 </style>
-  <style>/* Geçmişten Günümüze Bursa'da STEM — Kurumsal tema (Bursa yeşili) */
+  <style>/* Bursa STEM Atlası — Kurumsal tema (Bursa yeşili ve beyaz) */
 :root {
   --yesil-900: #123d27;
   --yesil-800: #18492f;
@@ -716,7 +716,7 @@ body {
   font-family: "Segoe UI", "Noto Sans", Roboto, "Helvetica Neue", Arial, sans-serif;
   line-height: 1.6; font-size: var(--fs); -webkit-font-smoothing: antialiased;
 }
-h1, h2, h3, h4 { font-family: "Noto Serif", Georgia, "Times New Roman", serif; color: var(--yesil-900); line-height: 1.25; margin: 0 0 .5em; letter-spacing: -.005em; }
+h1, h2, h3, h4 { font-family: inherit; color: var(--yesil-900); line-height: 1.25; margin: 0 0 .5em; letter-spacing: -.005em; }
 h1 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); }
 h2 { font-size: clamp(1.35rem, 2.4vw, 1.85rem); }
 h3 { font-size: 1.15rem; }
@@ -745,7 +745,7 @@ button { font: inherit; cursor: pointer; }
 .marka .amblem { width: 60px; height: 60px; flex: none; }
 .marka .kurum { font-size: .72rem; color: var(--metin-2); line-height: 1.3; display: none; }
 
-.marka .site-adi { font-family: "Noto Serif", Georgia, serif; font-weight: 700; color: var(--yesil-800); font-size: 1.12rem; line-height: 1.2; display: block; max-width: 19ch; }
+.marka .site-adi { font-family: inherit; font-weight: 700; color: var(--yesil-800); font-size: 1.12rem; line-height: 1.2; display: block; max-width: 19ch; }
 .nav { margin-left: auto; display: flex; align-items: center; gap: 2px; }
 .nav a { text-decoration: none; color: var(--metin); padding: 8px 8px; border-radius: 8px; font-size: .9rem; white-space: nowrap; }
 .nav a:hover { background: var(--yesil-50); color: var(--yesil-800); }
@@ -818,7 +818,7 @@ section[id], [id^="b-"] { scroll-margin-top: 140px; }
 .sayilar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: -1px; }
 .sayilar div { padding: 18px 12px; text-align: center; border-right: 1px solid var(--cizgi); }
 .sayilar div:last-child { border-right: 0; }
-.sayilar strong { display: block; font-family: "Noto Serif", Georgia, serif; font-size: 1.9rem; color: var(--yesil-700); line-height: 1.1; }
+.sayilar strong { display: block; font-family: inherit; font-size: 1.9rem; color: var(--yesil-700); line-height: 1.1; }
 .sayilar span { font-size: .84rem; color: var(--metin-2); }
 @media (max-width: 640px) { .sayilar { grid-template-columns: repeat(2, 1fr); } .sayilar div:nth-child(2) { border-right: 0; } .sayilar div { border-bottom: 1px solid var(--cizgi); } }
 
@@ -833,7 +833,7 @@ section[id], [id^="b-"] { scroll-margin-top: 140px; }
 
 .adim-izgara { counter-reset: adim; }
 .adim { padding: 22px; position: relative; }
-.adim::before { counter-increment: adim; content: counter(adim); position: absolute; top: 18px; right: 20px; font-family: "Noto Serif", Georgia, serif; font-size: 2.6rem; color: var(--yesil-200); font-weight: 700; line-height: 1; }
+.adim::before { counter-increment: adim; content: counter(adim); position: absolute; top: 18px; right: 20px; font-family: inherit; font-size: 2.6rem; color: var(--yesil-200); font-weight: 700; line-height: 1; }
 .adim h3 { margin-top: 4px; }
 
 /* ---------- Varlık kartları ---------- */
@@ -979,6 +979,124 @@ section[id], [id^="b-"] { scroll-margin-top: 140px; }
 .ozel-model iframe { display: block; width: 100%; height: clamp(440px, 72vh, 720px); border: 1px solid var(--cizgi); border-radius: var(--r); background: #f8fafc; }
 .ozel-not { margin: 8px 0 0; font-size: .86rem; color: var(--metin-2); }
 .ozel-model[hidden], .inceleme[hidden] { display: none; }
+
+/* Bursa YEĞİTEK logosu */
+.marka img.logo-yatay { width: auto; height: 58px; max-width: 170px; }
+@media (max-width: 1240px) { .marka img.logo-yatay { height: 50px; } }
+@media (max-width: 520px) { .marka img.logo-yatay { height: 40px; } }
+.alt-logo { display: block; width: 132px; height: auto; background: #fff; border-radius: 14px; padding: 10px; margin-bottom: 14px; }
+
+
+/* =====================================================================
+   TASARIM 2 — Yan menülü, tam ekran girişli düzen (Bursa yeşili ve beyaz)
+   ===================================================================== */
+:root {
+  --bursa-koyu: #0b3a23; --bursa: #0f5132; --bursa-vurgu: #1f9d55; --bursa-vurgu-2: #23b161; --bursa-acik: #e9f6ee;
+  --yan: 288px;
+  --yesil-900: #0b3a23; --yesil-800: #0f5132; --yesil-700: #157347; --yesil-600: #1f9d55; --yesil-500: #2bb468;
+  --yesil-200: #c6ebd3; --yesil-100: #e6f6ec; --yesil-50: #f2faf5; --zemin: #ffffff; --r: 18px;
+}
+body { font-family: "Segoe UI", "Noto Sans", Roboto, "Helvetica Neue", Arial, sans-serif; }
+h1, h2, h3, h4 { font-family: "Segoe UI", "Noto Sans", Roboto, Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+.ust-bant { display: none; }
+
+/* Düğmeler: hap biçimi */
+.btn { border-radius: 999px; padding: 12px 24px; text-transform: uppercase; letter-spacing: .03em; font-weight: 700; font-size: .9rem; }
+.btn-kucuk { padding: 8px 14px; font-size: .78rem; }
+.btn-ana { background: var(--bursa-vurgu); color: #fff; box-shadow: 0 6px 18px rgba(31,157,85,.28); }
+.btn-ana:hover { background: var(--bursa); color: #fff; }
+.btn-ikinci { border-color: var(--bursa-vurgu); color: var(--bursa); }
+.kart { border-radius: var(--r); border-color: #e3ece6; }
+.ust-yazi { color: var(--bursa-vurgu); }
+
+/* Yan menü (masaüstü) */
+.basl { background: var(--bursa-koyu); color: #fff; border: 0; }
+.basl .kap { width: 100%; }
+.marka { color: #fff; }
+.logo-daire { flex: none; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: #fff; box-shadow: 0 0 0 5px var(--bursa-vurgu), 0 0 0 10px rgba(255,255,255,.12); overflow: hidden; }
+.logo-daire img { width: 74%; height: 74%; object-fit: contain; }
+.marka .site-adi { color: #fff; font-family: inherit; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; max-width: none; }
+.nav a { color: #e6f3ea; text-transform: uppercase; font-weight: 600; letter-spacing: .04em; border-radius: 999px; }
+.nav a:hover { background: rgba(255,255,255,.1); color: #fff; }
+.nav a[aria-current="page"] { background: var(--bursa-vurgu); color: #fff; }
+.btn-ikon { border-radius: 999px; background: var(--bursa-vurgu); border: 0; color: #fff; }
+.btn-ikon:hover { background: var(--bursa-vurgu-2); color: #fff; }
+.kurum-alt { margin: 0; font-size: .74rem; line-height: 1.4; color: #a9cdb6; }
+.alt-bilgi { background: var(--bursa-koyu); }
+
+@media (min-width: 1100px) {
+  .basl { position: fixed; left: 0; top: 0; bottom: 0; width: var(--yan); z-index: 40; overflow-y: auto; }
+  .basl .kap { min-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 0; padding: 34px 18px 22px; text-align: center; }
+  .marka { flex-direction: column; gap: 16px; margin-bottom: 26px; }
+  .logo-daire { width: 172px; height: 172px; }
+  .marka .site-adi, .marka .site-adi { display: block !important; font-size: .95rem; line-height: 1.35; max-width: 22ch; }
+  .nav { position: static; transform: none; margin: 0; flex-direction: column; align-items: center; gap: 6px; width: 100%; box-shadow: none; padding: 0; background: none; }
+  .nav a { padding: 9px 18px; font-size: .86rem; text-align: center; }
+  .arac { margin-top: auto; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); width: 100%; justify-content: center; gap: 10px; }
+  .menu-ac { display: none !important; }
+  .arac .etiket { display: none; }
+  .btn-ikon { height: 44px; min-width: 44px; }
+  .kurum-alt { margin-top: 14px; }
+  main, .alt-bilgi { margin-left: var(--yan); }
+  .sekme-nav { top: 0; }
+  section[id], [id^="b-"] { scroll-margin-top: 70px; }
+  .erisim { position: fixed; left: calc(var(--yan) + 16px); right: auto; top: auto; bottom: 20px; }
+}
+/* Dar ekran: üst çubuk + soldan açılan menü */
+@media (max-width: 1099.98px) {
+  .basl { position: sticky; top: 0; z-index: 40; }
+  .basl .kap { display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+  .logo-daire { width: 52px; height: 52px; box-shadow: 0 0 0 3px var(--bursa-vurgu); }
+  .marka .site-adi { display: block !important; font-size: .82rem; max-width: 26ch; }
+  .menu-ac { display: inline-flex !important; }
+  .arac { margin-left: auto; }
+  .kurum-alt { display: none; }
+  .nav { position: fixed; inset: 0 auto 0 0; width: min(320px, 86vw); background: var(--bursa-koyu); flex-direction: column; align-items: stretch; padding: 84px 18px 18px; gap: 6px; box-shadow: 10px 0 40px rgba(0,0,0,.25); transform: translateX(-105%); transition: transform .25s; z-index: 60; margin: 0; }
+  .nav.acik { transform: none; }
+  .nav a { padding: 12px 16px; font-size: .95rem; }
+  .sekme-nav { top: 68px; }
+}
+@media (max-width: 520px) { .marka .site-adi { font-size: .72rem; max-width: 20ch; } }
+
+/* Tam ekran giriş: görsel geçişi, kavisli alt kenar, logolu rozet */
+.kahraman { position: relative; min-height: min(88vh, 820px); display: flex; align-items: center; justify-content: center; text-align: center; overflow: visible; background: var(--bursa-koyu); border: 0; border-radius: 0 0 50% 50% / 0 0 14% 14%; isolation: isolate; }
+.kahraman .slayt { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; z-index: -2; }
+.kahraman .slayt span { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; animation: slayt 48s infinite; transform: scale(1.06); }
+.kahraman .slayt span:first-child { opacity: 1; }
+@keyframes slayt { 0% { opacity: 0; transform: scale(1.06); } 3% { opacity: 1; } 12.5% { opacity: 1; } 16% { opacity: 0; transform: scale(1); } 100% { opacity: 0; } }
+.kahraman::before { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; background: linear-gradient(180deg, rgba(8,40,24,.72) 0%, rgba(8,40,24,.58) 45%, rgba(8,40,24,.82) 100%); }
+.kahraman-ic { width: min(1100px, 100% - 40px); padding: 90px 0 120px; color: #fff; }
+.kahraman .ust-yazi { color: #9fe3b8; font-size: .82rem; }
+.kahraman h1 { color: #fff; text-transform: uppercase; font-size: clamp(2.1rem, 5.6vw, 4.6rem); line-height: 1.05; letter-spacing: .01em; text-shadow: 0 3px 18px rgba(0,0,0,.45); margin-bottom: 18px; }
+.kahraman h1 em { font-style: normal; color: #fff; display: block; }
+.kahraman .giris { color: #eaf6ee; font-size: clamp(1rem, 1.6vw, 1.3rem); max-width: 60ch; margin: 0 auto; text-shadow: 0 2px 10px rgba(0,0,0,.4); }
+.kahraman .eylem { justify-content: center; margin-top: 30px; gap: 16px; }
+.kahraman .btn { font-size: 1rem; padding: 15px 30px; }
+.kahraman-rozet { position: absolute; left: 50%; bottom: -58px; transform: translateX(-50%); width: 116px; height: 116px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 5px var(--bursa-vurgu), 0 10px 30px rgba(0,0,0,.25); z-index: 3; }
+.kahraman-rozet img { width: 82%; height: 82%; object-fit: contain; }
+html[data-motion="0"] .kahraman .slayt span:not(:first-child) { display: none; }
+@media (prefers-reduced-motion: reduce) { .kahraman .slayt span:not(:first-child) { display: none; } }
+@media (max-width: 760px) { .kahraman { border-radius: 0 0 50% 50% / 0 0 6% 6%; min-height: 78vh; } .kahraman-rozet { width: 88px; height: 88px; bottom: -44px; } }
+
+/* Bölümler ve kartlar */
+.bolum h2 { text-transform: uppercase; letter-spacing: .02em; }
+.bolum.acik { background: var(--bursa-acik); }
+.sayilar strong { color: var(--bursa) !important; }
+
+/* Sayfanın başına dön */
+.yukari { position: fixed; right: 22px; bottom: 22px; width: 58px; height: 58px; border-radius: 50%; border: 0; background: var(--bursa-koyu); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,.25); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 50; }
+.yukari svg { width: 26px; height: 26px; }
+.yukari.gorunur { opacity: 1; pointer-events: auto; }
+.yukari:hover { background: var(--bursa-vurgu); transform: translateY(-2px); }
+@media print { .yukari { display: none; } main, .alt-bilgi { margin-left: 0 !important; } }
+@media (max-width: 1099.98px) { .basl .kap { width: min(1200px, 100% - 24px); } }
+.sayilar strong { font-weight: 800; }
+@media (max-width: 1099.98px) { .perde { z-index: 39; } }
+/* Giriş: Ulu Cami silueti */
+.kahraman { background-color: #0a3a22; background-position: center bottom; background-size: cover; background-repeat: no-repeat; }
+.kahraman::before { background: linear-gradient(180deg, rgba(5,34,20,.45) 0%, rgba(5,34,20,.1) 45%, rgba(5,34,20,.35) 100%); }
+.kahraman-ic { padding: 70px 0 220px; }
+@media (max-width: 760px) { .kahraman-ic { padding: 60px 0 160px; } }
 </style>
 </head>
 <body>
@@ -989,7 +1107,7 @@ window.addEventListener('error',function(e){var m=document.getElementById('iceri
   <div class="ust-bant" id="ust-bant"></div>
   <header class="basl" id="basl"></header>
   <main id="icerik" tabindex="-1">
-    <noscript><div class="kap bolum"><h1>Geçmişten Günümüze Bursa'da STEM</h1><p>Bu sitenin etkileşimli içeriklerini görüntülemek için tarayıcınızda JavaScript'i etkinleştirin. PDF materyallere <a href="pdf/">pdf klasöründen</a> ulaşabilirsiniz.</p></div></noscript>
+    <noscript><div class="kap bolum"><h1>Bursa STEM Atlası</h1><p>Bu sitenin etkileşimli içeriklerini görüntülemek için tarayıcınızda JavaScript'i etkinleştirin. PDF materyallere <a href="pdf/">pdf klasöründen</a> ulaşabilirsiniz.</p></div></noscript>
   </main>
   <footer class="alt-bilgi" id="alt-bilgi"></footer>
   <div class="sr" role="status" aria-live="polite" id="durum"></div>
@@ -1012,7 +1130,7 @@ window.addEventListener('error',function(e){var m=document.getElementById('iceri
 //# sourceMappingURL=leaflet.js.map
 </script>
   <script>/* data/izlekler.js */
-/* Geçmişten Günümüze Bursa'da STEM — izlek (tematik hat) tanımları */
+/* Bursa STEM Atlası — izlek (tematik hat) tanımları */
 window.VARLIKLAR = [];
 window.V = function (v) { window.VARLIKLAR.push(v); };
 
@@ -2320,8 +2438,8 @@ V({
   "en": "Merinos Factory"
  },
  "ozet": {
-  "tr": "Temeli 1935'te atılan Merinos Yünlü Sanayi Fabrikası, 1938'de Atatürk tarafından açıldı ve Cumhuriyet'in sanayileşme hamlesinin Bursa'daki simgelerinden biri oldu. Yünün işlenmesinden kumaş üretimine kadar pek çok aşamayı tek çatı altında toplayan fabrika 2000 yılında kapandı. Restore edilen binada 2011'de Merinos Tekstil Sanayi Müzesi açıldı.",
-  "en": "The Merinos Woollen Mill, whose foundation stone was laid in 1935, was opened by Atatürk in 1938 and became a symbol in Bursa of the Republic's industrialisation drive. Bringing many stages from processing wool to producing cloth under one roof, the factory closed in 2000. The Merinos Textile Industry Museum opened in the restored building in 2011."
+  "tr": "Temeli 1935'te atılan Merinos Yünlü Sanayi Fabrikası, 1938'de Atatürk tarafından açıldı ve Cumhuriyet'in sanayileşme hamlesinin Bursa'daki simgelerinden biri oldu. Yünün işlenmesinden kumaş üretimine kadar pek çok aşamayı tek çatı altında toplayan fabrika 2000 yılında kapandı. Fabrikanın bünyesindeki elektrik santrali kömürle ürettiği buharla elektrik üretirdi; bu elektrik uzun yıllar hem fabrikayı hem de şehri besledi. Restore edilen binada 2011'de Merinos Tekstil Sanayi Müzesi açıldı; santral binası da özgün yapısı korunarak Enerji Müzesi'ne dönüştürüldü.",
+  "en": "The Merinos Woollen Mill, whose foundation stone was laid in 1935, was opened by Atatürk in 1938 and became a symbol in Bursa of the Republic's industrialisation drive. Bringing many stages from processing wool to producing cloth under one roof, the factory closed in 2000. The Merinos Textile Industry Museum opened in the restored building in 2011. The factory's own power plant made electricity from coal-fired steam and for many years powered both the factory and the city; its building, with its original structure preserved, is now the Energy Museum."
  },
  "stem": {
   "bilim": {
@@ -2580,6 +2698,10 @@ V({
   [
    "Bursa Büyükşehir Belediyesi — Merinos Enerji Müzesi",
    "http://projeler.bursa.bel.tr/merinos-enerji-muzesi.html"
+  ],
+  [
+   "Bursa Büyükşehir Belediyesi — Merinos Enerji Müzesi sergisi haberi (2017)",
+   "https://www.bursa.bel.tr/dosyalar/resimler/haberler/23133_enerjimzesiii_201701131517.doc"
   ]
  ]
 });
@@ -5042,39 +5164,39 @@ V({
  ],
  "yaklasik": true,
  "ad": {
-  "tr": "Uludağ",
-  "en": "Uludağ (Mount Olympus of Mysia)"
+  "tr": "Uludağ ve Teleferik Hattı",
+  "en": "Uludağ and Its Gondola Line"
  },
  "ozet": {
-  "tr": "Marmara Bölgesi'nin en yüksek dağı olan Uludağ (2543 m), antik çağda Olympos olarak bilinirdi; 1925'e kadar Keşiş Dağı adıyla anıldı. Eteklerinden zirvesine doğru farklı bitki kuşakları sıralanır; bu da yükseltinin sıcaklık ve yağış üzerindeki etkisini gösteren canlı bir laboratuvardır. Uludağ göknarı gibi endemik türlere ev sahipliği yapan dağın bir bölümü 1961'den beri millî park olarak korunmaktadır.",
-  "en": "Uludağ (2,543 m), the highest mountain in the Marmara Region, was known in antiquity as Olympos and was called Keşiş Dağı until 1925. Distinct vegetation belts line its slopes from foot to summit, a living laboratory of how altitude affects temperature and rainfall. Home to endemic species such as the Uludağ fir, part of the mountain has been protected as a national park since 1961."
+  "tr": "Marmara Bölgesi'nin en yüksek dağı Uludağ'a (2543 m) Bursa'dan teleferikle çıkılır. Yaklaşık 9 km uzunluğundaki hat Teferrüç'ten başlar; Kadıyayla (1231 m) ve Sarıalan (1635 m) üzerinden Oteller Bölgesi'ne (1810 m) ulaşır. Böyle bir hattı dağa kurmak için direklerin yerini seçmek, halatın ağaçların ve arazinin üstünde güvenle kalmasını sağlamak, yeterli yolcu taşıyacak hızı ve kabin sayısını hesaplamak gerekir. Hat, Uludağ'ın etekten zirveye sıralanan bitki kuşaklarının üzerinden geçer; dağın bir bölümü 1961'den beri millî park olarak korunmaktadır.",
+  "en": "Uludağ (2,543 m), the highest mountain in the Marmara Region, is reached from Bursa by gondola. The line, about 9 km long, starts at Teferrüç and climbs via Kadıyayla (1,231 m) and Sarıalan (1,635 m) to the Hotels Area (1,810 m). Building such a line on a mountain means choosing where the towers go, keeping the rope safely above the trees and the ground, and working out the speed and number of cabins needed to carry enough passengers. The line crosses Uludağ's vegetation belts from foot to summit; part of the mountain has been protected as a national park since 1961."
  },
  "stem": {
   "bilim": {
-   "tr": "Yükselti ile sıcaklık değişimi, bitki kuşakları ve endemik türler.",
-   "en": "Temperature change with altitude, vegetation belts and endemic species."
+   "tr": "Kuvvet dengesi, halattaki gerilme ve sarkma, ağırlık, potansiyel enerji; yükseldikçe havanın soğuması.",
+   "en": "Balance of forces, rope tension and sag, weight, potential energy; air cooling with height."
   },
   "teknoloji": {
-   "tr": "Meteoroloji istasyonları, uydu görüntüleri, CBS (coğrafi bilgi sistemleri).",
-   "en": "Weather stations, satellite imagery, GIS."
+   "tr": "Çelik halat, direkler ve makara grupları, ayrılabilir kavramalı kabinler, elektrik motoru ve gerdirme düzeni.",
+   "en": "Steel rope, towers and sheave trains, detachable-grip cabins, electric motor and tensioning system."
   },
   "muhendislik": {
-   "tr": "Dağ yolları, heyelan önlemleri ve kış turizmi altyapısı.",
-   "en": "Mountain roads, landslide protection and winter-tourism infrastructure."
+   "tr": "Dağ arazisinde güzergâh ve direk yerleşimi; güvenlik payı, kapasite ve enerji planlaması; ormana en az zarar veren tasarım.",
+   "en": "Route and tower placement on mountain terrain; planning safety clearance, capacity and energy; designs that harm the forest as little as possible."
   },
   "matematik": {
-   "tr": "Eş yükselti eğrileri, eğim, ölçek ve doğrusal azalma.",
-   "en": "Contour lines, slope, scale and linear decrease."
+   "tr": "Açıklık–sarkma ilişkisi (açıklığın karesiyle artış), hız = yol ÷ zaman, saatlik kapasite hesabı, eğim ve ölçek.",
+   "en": "Span–sag relationship (growing with the square of the span), speed = distance ÷ time, hourly capacity, gradient and scale."
   }
  },
  "muh": [
   {
-   "tr": "Jeoloji mühendisliği",
-   "en": "Geological engineering"
+   "tr": "İnşaat mühendisliği",
+   "en": "Civil engineering"
   },
   {
-   "tr": "Orman mühendisliği",
-   "en": "Forest engineering"
+   "tr": "Makine mühendisliği",
+   "en": "Mechanical engineering"
   },
   {
    "tr": "Harita mühendisliği",
@@ -5083,17 +5205,10 @@ V({
  ],
  "gelisim": [
   [
-   "Jeolojik zaman",
-   {
-    "tr": "Dağ, milyonlarca yıl süren yer kabuğu hareketleriyle yükseldi.",
-    "en": "The mountain rose through crustal movements over millions of years."
-   }
-  ],
-  [
    "Antik çağ",
    {
-    "tr": "Olympos adıyla anıldı.",
-    "en": "It was known as Olympos."
+    "tr": "Dağ, Olympos adıyla anıldı.",
+    "en": "The mountain was known as Olympos."
    }
   ],
   [
@@ -5111,182 +5226,189 @@ V({
    }
   ],
   [
-   "Günümüz",
+   "29 Ekim 1963",
    {
-    "tr": "Dağ, 170'ten fazla endemik bitki türüyle korunması gereken bir doğal miras olarak öne çıkıyor.",
-    "en": "With more than 170 endemic plant species, the mountain stands out as natural heritage to protect."
+    "tr": "Türkiye'nin ilk teleferiği Bursa ile Uludağ arasında hizmete girdi.",
+    "en": "Türkiye's first cable car entered service between Bursa and Uludağ."
+   }
+  ],
+  [
+   "2014",
+   {
+    "tr": "Gondol tipi kabinlerle çalışan yeni hat açıldı ve yıl sonunda Oteller Bölgesi'ne uzatıldı.",
+    "en": "The new line with gondola cabins opened and was extended to the Hotels Area at the end of the year."
    }
   ]
  ],
  "bilim": {
   "baslik": {
-   "tr": "Yukarı çıktıkça iklim değişir",
-   "en": "Climbing changes the climate"
+   "tr": "Halat neden sarkar?",
+   "en": "Why does the rope sag?"
   },
   "metin": {
-   "tr": "Troposferde yükseldikçe hava genellikle her 100 metrede yaklaşık 0,6 °C soğur. Bu nedenle bir dağın eteğinden zirvesine çıkmak, kuzeye doğru uzun bir yolculuk yapmaya benzer: Etekte geniş yapraklı ağaçlar, daha yukarıda kayın ve göknar, en üstte ise ağaçların yetişemediği çayırlar görülür.",
-   "en": "In the troposphere air usually cools by about 0.6 °C per 100 m of height. Climbing a mountain is therefore like a long journey north: broadleaf forest first, then beech and fir, and finally alpine meadows above the tree line."
+   "tr": "Halatın ve kabinlerin ağırlığı halatı aşağı çeker; halattaki gerilme ise onu düz tutmaya çalışır. İki direk arasındaki sarkma yaklaşık olarak ağırlık × açıklık² ÷ (8 × gerilme) ile bulunur. Bu yüzden açıklık iki katına çıkınca sarkma yaklaşık dört katına çıkar. Mühendisler direk sayısını, direk boyunu ve halattaki gerilmeyi birlikte ayarlayarak halatı ağaçların ve arazinin üstünde güvenli bir yükseklikte tutar.",
+   "en": "The weight of the rope and cabins pulls the rope down, while the tension in the rope tries to keep it straight. The sag between two towers is roughly weight × span² ÷ (8 × tension), so doubling the span makes the sag about four times bigger. Engineers adjust the number of towers, their height and the rope tension together to keep the rope at a safe height above the trees and the ground."
   }
  },
  "parcalar": {
-  "temelkaya": {
+  "guzergah": {
    "ad": {
-    "tr": "Ana kaya kütlesi",
-    "en": "Bedrock mass"
+    "tr": "Hat güzergâhı",
+    "en": "Line route"
    },
    "gorev": {
-    "tr": "Dağın çekirdeğini oluşturan kayaçlar.",
-    "en": "The rocks forming the mountain's core."
+    "tr": "Arazi profili incelenerek istasyonlar arasındaki en uygun yol seçilir.",
+    "en": "The best path between stations is chosen by studying the terrain profile."
    }
   },
-  "etek": {
+  "istasyon": {
    "ad": {
-    "tr": "Etek kuşağı",
-    "en": "Foothill belt"
+    "tr": "İstasyonlar",
+    "en": "Stations"
    },
    "gorev": {
-    "tr": "Tarım alanlarının, kestane ve diğer geniş yapraklı ağaçların bulunduğu kuşak.",
-    "en": "Farmland, chestnut and broadleaf trees."
+    "tr": "Yolcuların inip bindiği, kabinlerin yavaşladığı yerler.",
+    "en": "Where passengers get on and off and cabins slow down: Teferrüç, Kadıyayla, Sarıalan and the Hotels Area."
    }
   },
-  "kayin": {
+  "motor": {
    "ad": {
-    "tr": "Kayın–göknar kuşağı",
-    "en": "Beech–fir belt"
+    "tr": "Motor ve gerdirme düzeni",
+    "en": "Drive and tensioning system"
    },
    "gorev": {
-    "tr": "Nemli ve serin orta yükseltilerdeki ormanlar.",
-    "en": "Moist, cool middle altitudes."
+    "tr": "Halatı sürekli döndürür ve gergin tutar.",
+    "en": "Keeps the rope moving continuously and under tension."
    }
   },
-  "goknar": {
+  "direk": {
    "ad": {
-    "tr": "Uludağ göknarı kuşağı",
-    "en": "Uludağ fir belt"
+    "tr": "Direkler",
+    "en": "Towers"
    },
    "gorev": {
-    "tr": "Karlı ve soğuk koşullara uyumlu iğne yapraklı orman.",
-    "en": "Conifer forest adapted to snow and cold."
+    "tr": "Halatı arazinin ve ağaçların üstünde tutar; açıklığı belirler.",
+    "en": "Hold the rope above the ground and trees; their number and height set the span and the sag."
    }
   },
-  "alpin": {
+  "makara": {
    "ad": {
-    "tr": "Alpin çayırlar",
-    "en": "Alpine meadows"
+    "tr": "Makara grupları",
+    "en": "Sheave trains"
    },
    "gorev": {
-    "tr": "Ağaç sınırının üstündeki kısa otların ve çiçeklerin bulunduğu alan.",
-    "en": "Short grasses and flowers above the tree line."
+    "tr": "Halatı direklerde az sürtünmeyle taşır; vadilerde halatı aşağıdan tutar.",
+    "en": "Let the rope pass over towers with little friction; in valleys, hold-down sheaves stop the rope from lifting off."
    }
   },
-  "zirve": {
+  "halat": {
    "ad": {
-    "tr": "Zirve",
-    "en": "Summit"
+    "tr": "Çelik halat",
+    "en": "Steel rope"
    },
    "gorev": {
-    "tr": "Kayalık, rüzgârlı ve en soğuk bölge.",
-    "en": "Rocky, windy and coldest zone."
+    "tr": "Kabinleri hem taşır hem çeker; iki direk arasında bir miktar sarkar.",
+    "en": "Both carries and pulls the cabins; it sags a little between two towers."
    }
   },
-  "kar": {
+  "kabin": {
    "ad": {
-    "tr": "Kar örtüsü",
-    "en": "Snow cover"
+    "tr": "Kabinler",
+    "en": "Cabins"
    },
    "gorev": {
-    "tr": "Eriyerek kaynakları ve akarsuları besler.",
-    "en": "Melts to feed springs and streams."
+    "tr": "8 kişilik gondollar; kabin aralığı ve halat hızı saatlik kapasiteyi belirler.",
+    "en": "Eight-person gondolas; cabin spacing and rope speed set the hourly capacity."
    }
   }
  },
  "insa": {
   "sira": [
-   "temelkaya",
-   "etek",
-   "kayin",
-   "goknar",
-   "alpin",
-   "zirve",
-   "kar"
+   "guzergah",
+   "istasyon",
+   "motor",
+   "direk",
+   "makara",
+   "halat",
+   "kabin"
   ],
   "ipucu": {
-   "tr": "Dağı eteğinden zirvesine doğru kur; kar en üste en son yağar.",
-   "en": "Build the mountain from foot to summit; snow falls on top last."
+   "tr": "Direkler ve makaralar kurulmadan halat çekilemez; kabinler en son asılır.",
+   "en": "The route and stations come first. The rope cannot be pulled until the towers and sheaves are in place; the cabins are hung on last."
   }
  },
  "etkinlik": {
   "ad": {
-   "tr": "Katman Katman Dağ Haritası",
-   "en": "Layer-by-Layer Mountain Map"
+   "tr": "Halat Ağaçlara Değmesin!",
+   "en": "Keep the Rope Above the Trees!"
   },
   "problem": {
-   "tr": "Kartonları üst üste koyarak eş yükselti eğrileri olan bir Uludağ maketi yapın ve her katmana uygun bitki kuşağını yerleştirin.",
-   "en": "Stack card layers to make a contour model of Uludağ and place the right vegetation belt on each layer."
+   "tr": "Masa üstünde engebeli bir \"dağ\" ve kâğıt ağaçlardan bir orman kurun. İki istasyon arasına gerdiğiniz ip, üzerinde yüklü bir kabin varken hiçbir ağaca değmemeli. Direklerin sayısını, boyunu ve yerini tasarlayın; en az direkle güvenli hattı bulun.",
+   "en": "Build a bumpy \"mountain\" with a forest of paper trees on a table. The string you stretch between two stations must not touch any tree while a loaded cabin hangs on it. Design the number, height and position of the towers, and find the safe line that uses the fewest towers."
   },
   "sure": {
-   "tr": "2–3 ders saati",
-   "en": "2–3 lessons"
+   "tr": "2 ders saati",
+   "en": "2 lessons"
   },
   "malzeme": {
-   "tr": "Oluklu mukavva, makas, yapıştırıcı, boya kalemleri, cetvel, eş yükselti şablonu",
-   "en": "Corrugated card, scissors, glue, colouring pencils, ruler, contour template"
+   "tr": "İp ya da kalın misina, ataş ve küçük ağırlıklar (ör. rondela), pipet ya da çubuklar (direk), oyun hamuru ya da mandal (direk ayağı), kitap ve kutular (arazi), kâğıttan ağaçlar, cetvel, bant, kronometre (makas ve misinayı öğretmen gözetiminde kullanın)",
+   "en": "String or thick fishing line, paper clips and small weights (e.g. washers), straws or sticks (towers), modelling clay or pegs (tower bases), books and boxes (terrain), paper trees, ruler, tape, stopwatch (use scissors and fishing line under teacher supervision)"
   },
   "kademe": {
    "okuloncesi": {
-    "tr": "Büyükten küçüğe dizdiği kartonlarla bir \"dağ\" yapar, en tepeye pamuktan kar koyar.",
-    "en": "Stacks card shapes from big to small into a \"mountain\" and puts cotton snow on top."
+    "tr": "Oyuncak kabini iki sandalye arasına gerilen ipe asar. İp gevşekken ve gerginken kabinin ne kadar alçaldığını karşılaştırır ve kâğıt ağaçlara değmeyen yolu bulur.",
+    "en": "Hangs a toy cabin on a string stretched between two chairs, compares how low it hangs when the string is slack or tight, and finds a path that misses the paper trees."
    },
    "ilkokul": {
-    "tr": "Her katmanı bir yükseltiyle eşleştirir ve bitki kuşaklarını renklendirir.",
-    "en": "Matches each layer to an altitude and colours the vegetation belts."
+    "tr": "Direk sayısını artırıp azaltarak ipin ağaçlara değip değmediğini gözlemler, sonuçları tabloya işler ve kabinin yolculuk süresini ölçer.",
+    "en": "Adds and removes towers to see whether the string touches the trees, records the results in a table and times the cabin’s trip."
    },
    "ortaokul": {
-    "tr": "Her 100 metrede 0,6 °C'lik azalmayı kullanarak katmanların sıcaklığını hesaplar.",
-    "en": "Calculates layer temperatures using a 0.6 °C drop per 100 m."
+    "tr": "Açıklığı ve ipin sarkmasını cetvelle ölçer; açıklık iki katına çıkınca sarkmanın nasıl değiştiğini grafikle gösterir. Hız = yol ÷ zaman ile kabinin hızını hesaplar.",
+    "en": "Measures the span and the sag with a ruler and graphs how the sag changes when the span doubles. Calculates cabin speed with speed = distance ÷ time."
    },
    "lise": {
-    "tr": "Maketi gerçek eş yükselti haritasıyla karşılaştırır; eğim ve heyelan riskiyle ilgili çıkarım yapar.",
-    "en": "Compares the model with a real contour map and infers slope and landslide risk."
+    "tr": "Sarkma ≈ ağırlık × açıklık² ÷ (8 × gerilme) ilişkisini deneyle sınar. Saatlik kapasite = (3600 × hız ÷ kabin aralığı) × kabindeki kişi sayısı formülüyle gerçek Uludağ hattının saatte 1500 yolcu kapasitesini yorumlar.",
+    "en": "Tests sag ≈ weight × span² ÷ (8 × tension) by experiment. Uses hourly capacity = (3600 × speed ÷ cabin spacing) × people per cabin to interpret the real Uludağ line’s capacity of 1,500 passengers an hour."
    }
   },
   "maarif": {
    "kb": [
-    "KB2.5",
-    "KB2.13",
-    "KB2.10"
+    "KB2.11",
+    "KB3.1",
+    "KB3.2"
    ],
    "e": [
     "merak",
-    "odaklanma",
-    "sorumluluk"
+    "sistematik",
+    "analitiklik"
    ],
    "deger": [
     "sorumluluk",
-    "estetik"
+    "tasarruf"
    ]
   },
   "degerlendirme": {
-   "tr": "Katmanlar ölçeğe uygun mu? Sıcaklık hesabı doğru mu?",
-   "en": "Are layers to scale? Are temperature calculations correct?"
+   "tr": "Yüklü kabin hiçbir ağaca değmeden bir istasyondan ötekine gidebildi mi? En az direkle güvenli hattı nasıl buldunuz? Tasarım kararlarınızı ölçümlerle gerekçelendirebildiniz mi?",
+   "en": "Did the loaded cabin travel from one station to the other without touching a tree? How did you find the safe line with the fewest towers? Could you justify your design decisions with measurements?"
   }
  },
  "calisma": [
   {
-   "tr": "Uludağ'daki bitki kuşaklarını eteğinden zirveye doğru sırala.",
-   "en": "Order Uludağ's vegetation belts from foot to summit."
+   "tr": "İki direk arasındaki açıklık 200 m'den 400 m'ye çıkarsa halatın sarkması yaklaşık kaç katına çıkar? Neden?",
+   "en": "If the span between two towers grows from 200 m to 400 m, about how many times bigger does the sag get? Why?"
   },
   {
-   "tr": "Etekte sıcaklık 20 °C ise 1500 m daha yukarıda sıcaklık yaklaşık kaç °C olur?",
-   "en": "If it is 20 °C at the foot, about how warm is it 1,500 m higher?"
+   "tr": "Halat saniyede 6 m ilerliyor ve kabinler arasında 115 m var. Bir saatte kaç kabin geçer? Her kabinde 8 kişi varsa saatte yaklaşık kaç yolcu taşınır?",
+   "en": "The rope moves 6 m per second and cabins are 115 m apart. How many cabins pass in an hour? With 8 people per cabin, about how many passengers are carried per hour?"
   },
   {
-   "tr": "Millî park ilan edilmesi dağı nasıl korur?",
-   "en": "How does national-park status protect the mountain?"
+   "tr": "Halat daha çok gerilirse sarkma azalır. Bunun direkler için bir sakıncası olabilir mi? Açıkla.",
+   "en": "Tightening the rope reduces the sag. Could this be a problem for the towers? Explain."
   },
   {
-   "tr": "Eş yükselti eğrilerinin sık olduğu yer dik midir, yoksa düz müdür? Neden?",
-   "en": "Where contour lines are close together, is the slope steep or gentle? Why?"
+   "tr": "Teferrüç'ten Oteller Bölgesi'ne yaklaşık 1400 m yükselen bir yolcu, havanın yaklaşık kaç °C soğuduğunu hisseder? (Her 100 m'de yaklaşık 0,6 °C)",
+   "en": "A passenger rising about 1,400 m from Teferrüç to the Hotels Area feels the air cool by about how many °C? (About 0.6 °C per 100 m)"
   }
  ],
  "kesbirlestir": "katman",
@@ -5296,12 +5418,12 @@ V({
    "https://uludagalan.ktb.gov.tr/TR-455592/uludag.html"
   ],
   [
-   "T.C. Kültür ve Turizm Bakanlığı — Bursa - Uludağ National Park",
-   "https://www.ktb.gov.tr/EN-99788/bursa---uludag-national-park.html"
+   "Bursa Büyükşehir Belediyesi — Yeni teleferik seferlerine başladı",
+   "https://www.bursa.bel.tr/haber/yeni-teleferik-seferlerine-basladi-17054"
   ],
   [
-   "T.C. Tarım ve Orman Bakanlığı — Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
-   "https://www.tarimorman.gov.tr/DKMP"
+   "Bursa Büyükşehir Belediyesi — Bursa'nın teleferiği Oteller Bölgesinde",
+   "https://www.bursa.bel.tr/haber/bursanin-teleferigi-oteller-bolgesinde-18618"
   ],
   [
    "T.C. Meteoroloji Genel Müdürlüğü",
@@ -5594,25 +5716,25 @@ V({
 });
 
 V({
- "id": "yesil-cami",
+ "id": "yesil-turbe",
  "izlek": "ates",
  "donem": "osmanli",
  "yil": {
-  "tr": "15. yy başı",
-  "en": "Early 15th century"
+  "tr": "1421",
+  "en": "1421"
  },
  "konum": [
-  40.1817,
-  29.0747
+  40.1813,
+  29.0749
  ],
- "yaklasik": false,
+ "yaklasik": true,
  "ad": {
-  "tr": "Yeşil Cami ve Çini Geometrisi",
-  "en": "Green Mosque and Tile Geometry"
+  "tr": "Yeşil Türbe ve Çini Geometrisi",
+  "en": "Green Tomb and Tile Geometry"
  },
  "ozet": {
-  "tr": "Çelebi Mehmed'in yaptırdığı Yeşil Cami, Hacı İvaz Paşa'nın en önemli eserlerinden biridir. Kaynaklarda inşa yılları 1414–1419 olarak verilir; iç süslemelerin 1424'te tamamlandığı belirtilir. Ters T planlı caminin süslemeleri Nakkaş Ali'ye, çinileri ise Mehmed el-Mecnun adlı ustaya atfedilir. Mihrabı ve mahfili, yaklaşık yüzde 80'i kuvars olan İznik çinileriyle kaplıdır. Altıgen ve üçgen çinilerin bir araya gelerek oluşturduğu desenler, matematiksel döşeme ilkesinin güzel bir örneğidir.",
-  "en": "Commissioned by Mehmed I, the Green Mosque is one of Hacı İvaz Paşa's most important works. Sources give its construction as 1414–1419 and say its interior decoration was completed in 1424. The decoration of this inverted-T-plan mosque is attributed to Nakkaş Ali and its tiles to a master named Mehmed el-Mecnun. The mihrab and royal loge are clad in İznik tiles that are about 80% quartz. Hexagonal and triangular tiles fitting together are a beautiful example of mathematical tiling."
+  "tr": "Yeşil Cami'nin karşısında yer alan Yeşil Türbe'yi Çelebi Sultan Mehmed 1421'de yaptırdı; mimarı Hacı İvaz Paşa'dır. Sekizgen planlı yapı, Selçuklu kümbetlerinin geleneğini sürdürür. Sekiz pencereli yüksek bir kasnağın üzerindeki kurşun kaplı kubbe yapıyı örter. Dış cephesi turkuaz renkli çinilerle kaplıdır; yapıya \"Yeşil\" adını veren de bu İznik çinileridir. Türbe; cami, medrese, hamam ve imaretle birlikte Yeşil Külliyesi'ni oluşturur.",
+  "en": "Facing the Green Mosque, the Green Tomb was commissioned by Sultan Mehmed I in 1421; its architect was Hacı İvaz Paşa. The octagonal building continues the tradition of Seljuk tomb towers (kümbet). A lead-covered dome on a tall drum with eight windows roofs the building. Its exterior is faced with turquoise tiles, and it is these İznik tiles that give it the name \"Green\". With the mosque, madrasa, bath and soup kitchen, the tomb forms the Yeşil (Green) Complex."
  },
  "stem": {
   "bilim": {
@@ -5620,16 +5742,16 @@ V({
    "en": "Light reflecting from glazed surfaces; colour perception."
   },
   "teknoloji": {
-   "tr": "Renkli sırlı çini, kesme çini mozaik ve ahşap oyma.",
-   "en": "Coloured glazed tiles, cut-tile mosaic and wood carving."
+   "tr": "Turkuaz sırlı çini, kurşun kaplı kubbe ve ahşap kapı işçiliği.",
+   "en": "Turquoise glazed tiles, a lead-covered dome and fine woodwork on the door."
   },
   "muhendislik": {
-   "tr": "Ters T plan: merkezi kubbe, yan eyvanlar ve üst kat mahfil.",
-   "en": "Inverted-T plan: central dome, side iwans and upper loge."
+   "tr": "Sekizgen gövde, yüksek kasnak ve kubbe: sekiz duvarın yükünü taşıyan örtü sistemi.",
+   "en": "Octagonal body, tall drum and dome: a roof system carried by eight walls."
   },
   "matematik": {
-   "tr": "Düzgün çokgenlerle düzlemi döşeme; altıgen, üçgen ve açı toplamları.",
-   "en": "Tiling the plane with regular polygons; hexagons, triangles and angle sums."
+   "tr": "Düzgün sekizgen (iç açısı 135°), düzgün çokgenlerle düzlemi döşeme ve açı toplamları.",
+   "en": "The regular octagon (interior angle 135°), tiling the plane with regular polygons and angle sums."
   }
  },
  "muh": [
@@ -5650,28 +5772,21 @@ V({
   [
    "1414–1419",
    {
-    "tr": "Cami, Çelebi Mehmed döneminde inşa edildi.",
-    "en": "The mosque was built in the reign of Mehmed I."
+    "tr": "Türbenin karşısındaki Yeşil Cami inşa edildi.",
+    "en": "The Green Mosque opposite the tomb was built."
    }
   ],
   [
-   "1424",
+   "1421",
    {
-    "tr": "İç süslemeler tamamlandı.",
-    "en": "The interior decoration was completed."
-   }
-  ],
-  [
-   "1855 sonrası",
-   {
-    "tr": "Bursa'daki külliyeler depremden etkilendi ve onarıldı.",
-    "en": "Bursa's mosque complexes were affected by the earthquake and repaired."
+    "tr": "Çelebi Sultan Mehmed, Yeşil Türbe'yi yaptırdı.",
+    "en": "Sultan Mehmed I had the Green Tomb built."
    }
   ],
   [
    "2014",
    {
-    "tr": "Yeşil Külliye, UNESCO Dünya Mirası alanının bir parçası oldu.",
+    "tr": "Yeşil Külliyesi, UNESCO Dünya Mirası alanının bir parçası oldu.",
     "en": "The Green Complex became part of a UNESCO World Heritage site."
    }
   ]
@@ -5682,95 +5797,95 @@ V({
    "en": "Which shapes tile without gaps?"
   },
   "metin": {
-   "tr": "Bir noktada birleşen çinilerin açıları toplamı tam 360° olmalıdır. Eşkenar üçgen (60°), kare (90°) ve düzgün altıgen (120°) tek başına boşluksuz döşeyebilir: 6 × 60, 4 × 90 ve 3 × 120 hep 360 eder. Düzgün beşgen (108°) ise tek başına döşeyemez, çünkü 360 sayısı 108'e tam bölünmez.",
-   "en": "The angles of tiles meeting at a point must add up to exactly 360°. Equilateral triangles (60°), squares (90°) and regular hexagons (120°) tile on their own: 6 × 60, 4 × 90 and 3 × 120 all make 360. A regular pentagon (108°) cannot, because 360 is not a multiple of 108."
+   "tr": "Bir noktada birleşen çinilerin açıları toplamı tam 360° olmalıdır. Eşkenar üçgen (60°), kare (90°) ve düzgün altıgen (120°) tek başına boşluksuz döşeyebilir: 6 × 60, 4 × 90 ve 3 × 120 hep 360 eder. Yeşil Türbe'nin planındaki düzgün sekizgenin iç açısı ise 135°'dir; sekizgenler tek başına döşeyemez. Ama iki sekizgenin arasına bir kare eklenirse 135 + 135 + 90 = 360 olur ve boşluksuz bir desen oluşur.",
+   "en": "The angles of tiles meeting at a point must add up to exactly 360°. Equilateral triangles (60°), squares (90°) and regular hexagons (120°) tile on their own: 6 × 60, 4 × 90 and 3 × 120 all make 360. The regular octagon of the Green Tomb's plan has an interior angle of 135°, so octagons cannot tile alone. Add a square between two octagons, though, and 135 + 135 + 90 = 360: a gap-free pattern appears."
   }
  },
  "parcalar": {
   "govde": {
    "ad": {
-    "tr": "Kübik gövde",
-    "en": "Cubic body"
+    "tr": "Sekizgen gövde",
+    "en": "Octagonal body"
    },
    "gorev": {
-    "tr": "İki katlı taşıyıcı duvarlar; kuzey cephesi mermerle kaplıdır.",
-    "en": "Two-storey load-bearing walls; the north façade is faced with marble."
+    "tr": "Sekiz yüzlü taşıyıcı duvarlar; Selçuklu kümbet geleneğini sürdürür.",
+    "en": "Eight load-bearing walls continuing the Seljuk kümbet tradition."
    }
   },
-  "merkez": {
+  "kapi": {
    "ad": {
-    "tr": "Merkezi kubbeli mekân",
-    "en": "Central domed hall"
+    "tr": "Giriş ve ahşap kapı",
+    "en": "Entrance and wooden door"
    },
    "gorev": {
-    "tr": "Kubbeyle örtülü orta alan.",
-    "en": "The domed central space."
+    "tr": "Osmanlı ahşap işçiliğinin güzel bir örneği olan kapı.",
+    "en": "A door that is a fine example of Ottoman woodwork."
    }
   },
-  "eyvanlar": {
+  "pencereler": {
    "ad": {
-    "tr": "Yan eyvanlar",
-    "en": "Side iwans"
+    "tr": "Pencereler",
+    "en": "Windows"
    },
    "gorev": {
-    "tr": "Merkezi mekânın iki yanındaki kubbeli bölümler.",
-    "en": "Domed bays on either side of the centre."
-   }
-  },
-  "mihrapeyvani": {
-   "ad": {
-    "tr": "Mihrap eyvanı",
-    "en": "Prayer-hall iwan"
-   },
-   "gorev": {
-    "tr": "Kıble yönünde, çinilerle kaplı ibadet bölümü.",
-    "en": "The tiled prayer hall facing the qibla."
-   }
-  },
-  "mahfil": {
-   "ad": {
-    "tr": "Hünkâr mahfili",
-    "en": "Royal loge"
-   },
-   "gorev": {
-    "tr": "Üst katta, merkezi mekâna bakan süslü bölüm.",
-    "en": "The decorated upper loge overlooking the centre."
-   }
-  },
-  "kubbeler": {
-   "ad": {
-    "tr": "Kubbeler",
-    "en": "Domes"
-   },
-   "gorev": {
-    "tr": "Mekânları örter; merkezi kubbe ışık alır.",
-    "en": "Roof the spaces; the central dome admits light."
+    "tr": "Yüzlerdeki pencereler içeriye ışık verir; alınlıklarında yazılar bulunur.",
+    "en": "Windows on the faces let in light; their lunettes carry inscriptions."
    }
   },
   "ciniler": {
    "ad": {
-    "tr": "Çini kaplamalar",
-    "en": "Tile revetments"
+    "tr": "Çini kaplama",
+    "en": "Tile revetment"
    },
    "gorev": {
-    "tr": "Mihrabı ve mahfili kaplayan İznik çinileri.",
-    "en": "İznik tiles cladding the mihrab and royal loge."
+    "tr": "Dış cepheyi kaplayan turkuaz çiniler; yapıya adını verir.",
+    "en": "Turquoise tiles covering the exterior; they give the building its name."
+   }
+  },
+  "kasnak": {
+   "ad": {
+    "tr": "Kasnak",
+    "en": "Drum"
+   },
+   "gorev": {
+    "tr": "Kubbeyi taşıyan, sekiz pencereli yüksek bölüm.",
+    "en": "The tall section with eight windows that carries the dome."
+   }
+  },
+  "kubbe": {
+   "ad": {
+    "tr": "Kurşun kaplı kubbe",
+    "en": "Lead-covered dome"
+   },
+   "gorev": {
+    "tr": "Yapıyı örten kubbe; dış yüzü kurşunla kaplıdır.",
+    "en": "The dome roofing the building; its outer surface is covered with lead."
+   }
+  },
+  "alem": {
+   "ad": {
+    "tr": "Alem",
+    "en": "Finial"
+   },
+   "gorev": {
+    "tr": "Kubbenin tepesindeki metal süs.",
+    "en": "The metal finial on top of the dome."
    }
   }
  },
  "insa": {
   "sira": [
    "govde",
-   "merkez",
-   "eyvanlar",
-   "mihrapeyvani",
-   "mahfil",
-   "kubbeler",
-   "ciniler"
+   "kapi",
+   "pencereler",
+   "ciniler",
+   "kasnak",
+   "kubbe",
+   "alem"
   ],
   "ipucu": {
-   "tr": "Süsleme her zaman en son yapılır: Önce taşıyıcı gövde ve mekânlar, sonra kubbeler, en son da çiniler.",
-   "en": "Decoration always comes last: structure and spaces first, then domes, then tiles."
+   "tr": "Önce taşıyıcı gövde, sonra kasnak ve kubbe kurulur. Çini kaplama duvarlar tamamlandıktan sonra yapılır; alem en son yerleşir.",
+   "en": "The load-bearing body comes first, then the drum and dome. Tiles go on once the walls are finished; the finial is placed last."
   }
  },
  "etkinlik": {
@@ -5779,8 +5894,8 @@ V({
    "en": "Tessellation Lab"
   },
   "problem": {
-   "tr": "Bir cami duvarını kaplamak için yalnızca iki farklı düzgün çokgen kullanarak boşluk bırakmayan bir desen tasarlayın.",
-   "en": "Design a gap-free wall pattern for a mosque using only two different regular polygons."
+   "tr": "Bir türbe duvarını kaplamak için yalnızca iki farklı düzgün çokgen kullanarak boşluk bırakmayan bir desen tasarlayın.",
+   "en": "Design a gap-free wall pattern for a tomb using only two different regular polygons."
   },
   "sure": {
    "tr": "2 ders saati",
@@ -5804,8 +5919,8 @@ V({
     "en": "Measures interior angles and proves the 360° rule."
    },
    "lise": {
-    "tr": "Yarı düzgün döşemeleri (ör. 3.6.3.6) adlandırır ve Yeşil Cami'deki desenlerle karşılaştırır.",
-    "en": "Names semi-regular tilings (e.g. 3.6.3.6) and compares them with Green Mosque patterns."
+    "tr": "Yarı düzgün döşemeleri (ör. 4.8.8 ve 3.6.3.6) adlandırır; Yeşil Türbe'nin sekizgen planıyla 4.8.8 döşemesi arasındaki ilişkiyi açıklar.",
+    "en": "Names semi-regular tilings (e.g. 4.8.8 and 3.6.3.6) and explains the link between the Green Tomb's octagonal plan and the 4.8.8 tiling."
    }
   },
   "maarif": {
@@ -5839,8 +5954,8 @@ V({
    "en": "Why can't a regular pentagon tile on its own?"
   },
   {
-   "tr": "Yeşil Cami'nin planındaki bölümleri adlandır.",
-   "en": "Name the parts of the Green Mosque plan."
+   "tr": "Yeşil Türbe'nin sekizgen planındaki bir iç açı kaç derecedir? Sekizgenlerle boşluksuz döşeme yapmak için hangi şekle ihtiyaç vardır?",
+   "en": "What is an interior angle of the Green Tomb's octagonal plan? Which shape do you need to tile with octagons?"
   },
   {
    "tr": "Çevrende döşeme (mozaik) örneği gördüğün iki yer yaz.",
@@ -5851,12 +5966,12 @@ V({
  "uygulama": "cini",
  "kaynak": [
   [
-   "Bursa Büyükşehir Belediyesi Alan Başkanlığı — Yeşil Camii",
-   "https://alanbaskanligi.bursa.bel.tr/yesil-camii/"
+   "T.C. Kültür ve Turizm Bakanlığı Bursa İl Kültür ve Turizm Müdürlüğü — Türbeler",
+   "https://bursa.ktb.gov.tr/TR-70244/turbeler.html"
   ],
   [
-   "T.C. Kültür ve Turizm Bakanlığı Kültür Portalı — Yeşil Cami",
-   "https://beta.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/yesil-cami"
+   "T.C. Kültür ve Turizm Bakanlığı Kültür Portalı — Yeşil Külliyesi",
+   "https://beta.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/yesil-kulliyesi"
   ],
   [
    "UNESCO Dünya Mirası Merkezi — Bursa ve Cumalıkızık: Osmanlı İmparatorluğu'nun Doğuşu",
@@ -7247,29 +7362,29 @@ V({
  ],
  "yaklasik": true,
  "ad": {
-  "tr": "Elektrikli Araç: Togg Gemlik",
-  "en": "Electric Vehicle: Togg Gemlik"
+  "tr": "Elektrikli Araç: TOGG Gemlik",
+  "en": "Electric Vehicle: TOGG Gemlik"
  },
  "ozet": {
-  "tr": "Bursa'nın Gemlik ilçesindeki yaklaşık 1,2 milyon metrekarelik Togg Teknoloji Kampüsü, 29 Ekim 2022'de açıldı. Kampüste \"Türkiye'nin Otomobili\" olarak tanıtılan Togg'un elektrikli araçları üretilmektedir. Elektrikli araçlarda içten yanmalı motorun yerini batarya, elektrik motoru ve güç elektroniği alır; araç bir yazılım platformu gibi güncellenebilir.",
-  "en": "The Togg Technology Campus, covering about 1.2 million m² in Gemlik, Bursa, opened on 29 October 2022. It produces the electric vehicles of Togg, presented as \"Türkiye's Car\". In electric vehicles the combustion engine is replaced by a battery, electric motor and power electronics, and the car can be updated like a software platform."
+  "tr": "Bursa'nın Gemlik ilçesindeki yaklaşık 1,2 milyon metrekarelik TOGG Teknoloji Kampüsü, 29 Ekim 2022'de açıldı. Kampüste \"Türkiye'nin Otomobili\" olarak tanıtılan TOGG'un elektrikli araçları üretilmektedir. Elektrikli araçlarda içten yanmalı motorun yerini batarya, elektrik motoru ve güç elektroniği alır; araç tabandaki bataryanın üzerine \"kaykay\" gibi kurulur. TOGG'un açıklamasına göre uzun menzilli seçenekte WLTP menzili 523 km'dir; 180 kW DC şarjla batarya %20'den %80'e yaklaşık 28 dakikada dolar.",
+  "en": "The TOGG Technology Campus, covering about 1.2 million m² in Gemlik, Bursa, opened on 29 October 2022. It produces the electric vehicles of TOGG, presented as \"Türkiye's Car\". In electric vehicles the combustion engine is replaced by a battery, an electric motor and power electronics, and the car is built like a \"skateboard\" on top of the battery in its floor. According to TOGG, the long-range option has a WLTP range of 523 km, and 180 kW DC charging takes the battery from 20% to 80% in about 28 minutes."
  },
  "stem": {
   "bilim": {
-   "tr": "Elektrokimyasal enerji depolama, elektromıknatıs, enerji dönüşümü.",
-   "en": "Electrochemical energy storage, electromagnets, energy conversion."
+   "tr": "Elektrokimyasal enerji depolama, elektromıknatıs, enerji dönüşümü, hava direnci ve sürtünme.",
+   "en": "Electrochemical energy storage, electromagnets, energy conversion, air resistance and friction."
   },
   "teknoloji": {
-   "tr": "Lityum iyon batarya, invertör, rejeneratif fren, yazılım güncellemeleri.",
-   "en": "Lithium-ion battery, inverter, regenerative braking, software updates."
+   "tr": "Lityum iyon batarya, invertör, rejeneratif fren, şarj altyapısı, yazılım güncellemeleri.",
+   "en": "Lithium-ion battery, inverter, regenerative braking, charging infrastructure, software updates."
   },
   "muhendislik": {
-   "tr": "Batarya soğutma, ağırlık dağılımı ve güvenlik tasarımı.",
-   "en": "Battery cooling, weight distribution and safety design."
+   "tr": "Kaykay platformu, batarya soğutma, ağırlık dağılımı, montaj sırası ve güvenlik tasarımı.",
+   "en": "Skateboard platform, battery cooling, weight distribution, assembly order and safety design."
   },
   "matematik": {
-   "tr": "Enerji (kWh), menzil, verim ve yüzde hesapları.",
-   "en": "Energy (kWh), range, efficiency and percentages."
+   "tr": "Enerji (kWh), tüketim (kWh/100 km), menzil, verim ve yüzde hesapları.",
+   "en": "Energy (kWh), consumption (kWh/100 km), range, efficiency and percentages."
   }
  },
  "muh": [
@@ -7308,8 +7423,8 @@ V({
   [
    "29 Ekim 2022",
    {
-    "tr": "Gemlik'teki Togg Teknoloji Kampüsü açıldı.",
-    "en": "The Togg Technology Campus in Gemlik opened."
+    "tr": "Gemlik'teki TOGG Teknoloji Kampüsü açıldı.",
+    "en": "The TOGG Technology Campus in Gemlik opened."
    }
   ],
   [
@@ -7430,37 +7545,37 @@ V({
  },
  "etkinlik": {
   "ad": {
-   "tr": "En Verimli Elektrikli Araba",
-   "en": "The Most Efficient Electric Car"
+   "tr": "Kaykaydan Elektrikli Araca",
+   "en": "From Skateboard to Electric Car"
   },
   "problem": {
-   "tr": "Küçük bir doğru akım (DC) motoru ve pille çalışan bir araç yapın. Aynı pille en uzun mesafeyi gidecek şekilde ağırlığı ve tekerlek boyutunu ayarlayın.",
-   "en": "Build a car powered by a small DC motor and battery; tune weight and wheel size to go furthest on one battery."
+   "tr": "Otomotiv montaj hattı etkinliğinin devamı olarak küçük bir doğru akım (DC) motoru ve pille çalışan bir elektrikli araç kurun. Önce \"kaykay\" platformunu hazırlayın: pili tabana, motoru arka aksa yerleştirin; gövdeyi en son ekleyin. Aracınızı düz zeminde ve rampada test edin; aynı pille en uzun mesafeyi gitmesi için ağırlığı, tekerlek boyutunu ve gövde biçimini iyileştirin.",
+   "en": "As a follow-up to the automotive assembly-line activity, build an electric car powered by a small direct-current (DC) motor and a battery. First prepare the \"skateboard\" platform: put the battery in the floor and the motor on the rear axle; add the body last. Test your car on the flat and on a ramp, and improve its mass, wheel size and body shape so that it travels as far as possible on the same battery."
   },
   "sure": {
    "tr": "3 ders saati",
    "en": "3 lessons"
   },
   "malzeme": {
-   "tr": "Küçük DC motor, pil yuvası ve pil, anahtar, kablolar, karton ya da köpük şasi, kapaktan tekerlekler, pipet, şiş, lastik bant (öğretmen gözetiminde)",
-   "en": "Small DC motor, battery holder and batteries, switch, wires, card or foam chassis, lid wheels, straws, skewers, rubber band (supervised)"
+   "tr": "Küçük DC motor, pil yuvası ve pil, anahtar, kablolar, karton ya da köpük şasi, kapaktan tekerlekler, pipet, şiş, lastik bant, rampa için kitap ve karton, şerit metre (kesici aletler ve devre öğretmen gözetiminde)",
+   "en": "Small DC motor, battery holder and battery, switch, wires, card or foam chassis, bottle-cap wheels, straws, skewers, rubber bands, books and card for a ramp, tape measure (cutting tools and circuits under teacher supervision)"
   },
   "kademe": {
    "okuloncesi": {
-    "tr": "Pilli oyuncakları inceler ve \"Enerji nereden geliyor?\" sorusunu konuşur.",
-    "en": "Explores battery toys and talks about \"where the energy comes from\"."
+    "tr": "Pilli oyuncak araçları inceler, pilin aracın neresinde durduğunu bulur ve \"Enerji nereden geliyor?\" sorusunu konuşur.",
+    "en": "Explores battery toy cars, finds where the battery sits and talks about \"where the energy comes from\"."
    },
    "ilkokul": {
-    "tr": "Basit bir elektrik devresi kurarak motoru çalıştırır ve aracı hareket ettirir.",
-    "en": "Builds a simple circuit to run the motor and move the car."
+    "tr": "Basit bir elektrik devresi kurarak motoru çalıştırır; pili tabana yerleştirip aracın devrilmeden ilerlediğini gözlemler.",
+    "en": "Builds a simple circuit to run the motor, places the battery in the floor and observes the car moving without tipping over."
    },
    "ortaokul": {
-    "tr": "Kütlenin ve tekerlek çapının menzile etkisini değişkenleri kontrol ederek test eder.",
-    "en": "Tests how mass and wheel diameter affect range, controlling variables."
+    "tr": "Kütlenin, tekerlek çapının ve gövde biçiminin aracın aldığı yola etkisini, her seferinde tek bir değişkeni değiştirerek test eder ve sonuçları tabloya işler.",
+    "en": "Tests how mass, wheel diameter and body shape affect the distance travelled, changing one variable at a time and recording the results in a table."
    },
    "lise": {
-    "tr": "Enerji tüketimini (Wh/m) hesaplar ve rejeneratif frenin sağladığı enerji kazancını modeller.",
-    "en": "Calculates energy use (Wh/m) and models the gain from regenerative braking."
+    "tr": "Modeldeki Menzil laboratuvarıyla güzergâhın, hızın ve rejeneratif frenin tüketime (kWh/100 km) etkisini karşılaştırır; enerji = güç × zaman ilişkisiyle kendi aracının harcadığı enerjiyi metre başına (Wh/m) hesaplar.",
+    "en": "Uses the model's range lab to compare how route, speed and regenerative braking affect consumption (kWh/100 km), and uses energy = power × time to calculate their own car's energy use per metre (Wh/m)."
    }
   },
   "maarif": {
@@ -7480,32 +7595,36 @@ V({
    ]
   },
   "degerlendirme": {
-   "tr": "Devre güvenli biçimde kuruldu mu? Menzildeki artış ölçümle gösterildi mi?",
-   "en": "Was the circuit built safely? Was the range gain shown by measurement?"
+   "tr": "Devre güvenli biçimde kuruldu mu? Kaykay platformu dengeli mi? Yapılan iyileştirmenin aracın aldığı yolu artırdığı ölçümlerle gösterildi mi?",
+   "en": "Was the circuit built safely? Is the skateboard platform balanced? Did measurements show that the improvement increased the distance travelled?"
   }
  },
  "calisma": [
   {
-   "tr": "Elektrikli araç ile içten yanmalı motorlu aracın enerji kaynaklarını karşılaştır.",
-   "en": "Compare the energy sources of electric and combustion cars."
+   "tr": "Elektrikli araç neden \"kaykay\" gibi kurulur? Bataryanın tabanda olmasının iki yararını yaz.",
+   "en": "Why is an electric car built like a \"skateboard\"? Write two benefits of having the battery in the floor."
   },
   {
-   "tr": "Rejeneratif fren nasıl çalışır?",
-   "en": "How does regenerative braking work?"
+   "tr": "Rejeneratif fren şehir içinde mi, çevre yolunda mı daha çok enerji kazandırır? Neden?",
+   "en": "Does regenerative braking save more energy in the city or on a ring road? Why?"
   },
   {
    "tr": "Bataryası 60 kWh olan bir araç 100 km'de 15 kWh harcıyorsa menzili yaklaşık kaç km'dir?",
-   "en": "With a 60 kWh battery and 15 kWh per 100 km, what is the range?"
+   "en": "If a car with a 60 kWh battery uses 15 kWh per 100 km, what is its approximate range?"
   },
   {
-   "tr": "Kullanılmış bataryalar çevre açısından neden önemlidir?",
-   "en": "Why are used batteries an important environmental issue?"
+   "tr": "Hız iki katına çıktığında hava direnci yaklaşık kaç katına çıkar? Bu durum otoyolda menzili nasıl etkiler?",
+   "en": "When speed doubles, about how many times greater does air resistance become? How does this affect range on the motorway?"
   }
  ],
  "kesbirlestir": "dongu",
  "kaynak": [
   [
-   "Togg",
+   "TOGG — T10X",
+   "https://togg.com.tr/en/t10x"
+  ],
+  [
+   "TOGG",
    "https://www.togg.com.tr/"
   ],
   [
@@ -7781,39 +7900,38 @@ V({
 
 </script>
   <script>/* pdf/manifest.js */
-window.PDF_MANIFEST = {"pdf/tr/ogretmen-ipek-bocegi.pdf": {"s": 3, "kb": 100}, "pdf/tr/ogrenci-ipek-bocegi.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-koza-han.pdf": {"s": 4, "kb": 101}, "pdf/tr/ogrenci-koza-han.pdf": {"s": 4, "kb": 100}, "pdf/tr/ogretmen-bedesten.pdf": {"s": 3, "kb": 100}, "pdf/tr/ogrenci-bedesten.pdf": {"s": 4, "kb": 101}, "pdf/tr/ogretmen-ipek-dokuma.pdf": {"s": 3, "kb": 100}, "pdf/tr/ogrenci-ipek-dokuma.pdf": {"s": 4, "kb": 99}, "pdf/tr/ogretmen-merinos.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-merinos.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-teknik-tekstil.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-teknik-tekstil.pdf": {"s": 4, "kb": 98}, "pdf/tr/ogretmen-termal-kaynak.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-termal-kaynak.pdf": {"s": 4, "kb": 99}, "pdf/tr/ogretmen-eski-kaplica.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-eski-kaplica.pdf": {"s": 4, "kb": 100}, "pdf/tr/ogretmen-su-terazisi.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-su-terazisi.pdf": {"s": 4, "kb": 98}, "pdf/tr/ogretmen-uluabat.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-uluabat.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-ulu-cami.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-ulu-cami.pdf": {"s": 4, "kb": 101}, "pdf/tr/ogretmen-irgandi.pdf": {"s": 3, "kb": 100}, "pdf/tr/ogrenci-irgandi.pdf": {"s": 4, "kb": 100}, "pdf/tr/ogretmen-cumalikizik.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-cumalikizik.pdf": {"s": 4, "kb": 98}, "pdf/tr/ogretmen-darussifa.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-darussifa.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-uludag.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-uludag.pdf": {"s": 4, "kb": 99}, "pdf/tr/ogretmen-iznik-cini.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-iznik-cini.pdf": {"s": 4, "kb": 99}, "pdf/tr/ogretmen-yesil-cami.pdf": {"s": 3, "kb": 100}, "pdf/tr/ogrenci-yesil-cami.pdf": {"s": 4, "kb": 99}, "pdf/tr/ogretmen-saat-kulesi.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-saat-kulesi.pdf": {"s": 4, "kb": 98}, "pdf/tr/ogretmen-karagoz.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-karagoz.pdf": {"s": 4, "kb": 99}, "pdf/tr/ogretmen-guhem.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-guhem.pdf": {"s": 4, "kb": 98}, "pdf/tr/ogretmen-teleferik.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-teleferik.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-otomotiv.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-otomotiv.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-togg.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-togg.pdf": {"s": 5, "kb": 117}, "pdf/tr/ogretmen-rayli-sistem.pdf": {"s": 3, "kb": 99}, "pdf/tr/ogrenci-rayli-sistem.pdf": {"s": 5, "kb": 117}};
+window.PDF_MANIFEST = {"pdf/tr/ogretmen-ipek-bocegi.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-ipek-bocegi.pdf": {"s": 5, "kb": 438}, "pdf/tr/ogretmen-koza-han.pdf": {"s": 4, "kb": 421}, "pdf/tr/ogrenci-koza-han.pdf": {"s": 4, "kb": 420}, "pdf/tr/ogretmen-bedesten.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-bedesten.pdf": {"s": 4, "kb": 421}, "pdf/tr/ogretmen-ipek-dokuma.pdf": {"s": 3, "kb": 420}, "pdf/tr/ogrenci-ipek-dokuma.pdf": {"s": 4, "kb": 419}, "pdf/tr/ogretmen-merinos.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-merinos.pdf": {"s": 5, "kb": 437}, "pdf/tr/ogretmen-teknik-tekstil.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-teknik-tekstil.pdf": {"s": 4, "kb": 418}, "pdf/tr/ogretmen-termal-kaynak.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-termal-kaynak.pdf": {"s": 4, "kb": 419}, "pdf/tr/ogretmen-eski-kaplica.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-eski-kaplica.pdf": {"s": 4, "kb": 420}, "pdf/tr/ogretmen-su-terazisi.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-su-terazisi.pdf": {"s": 4, "kb": 418}, "pdf/tr/ogretmen-uluabat.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-uluabat.pdf": {"s": 5, "kb": 437}, "pdf/tr/ogretmen-ulu-cami.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-ulu-cami.pdf": {"s": 4, "kb": 420}, "pdf/tr/ogretmen-irgandi.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-irgandi.pdf": {"s": 4, "kb": 420}, "pdf/tr/ogretmen-cumalikizik.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-cumalikizik.pdf": {"s": 4, "kb": 418}, "pdf/tr/ogretmen-darussifa.pdf": {"s": 3, "kb": 418}, "pdf/tr/ogrenci-darussifa.pdf": {"s": 5, "kb": 437}, "pdf/tr/ogretmen-uludag.pdf": {"s": 3, "kb": 420}, "pdf/tr/ogrenci-uludag.pdf": {"s": 4, "kb": 419}, "pdf/tr/ogretmen-iznik-cini.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-iznik-cini.pdf": {"s": 4, "kb": 419}, "pdf/tr/ogretmen-yesil-turbe.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-yesil-turbe.pdf": {"s": 4, "kb": 419}, "pdf/tr/ogretmen-saat-kulesi.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-saat-kulesi.pdf": {"s": 4, "kb": 418}, "pdf/tr/ogretmen-karagoz.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-karagoz.pdf": {"s": 4, "kb": 419}, "pdf/tr/ogretmen-guhem.pdf": {"s": 3, "kb": 418}, "pdf/tr/ogrenci-guhem.pdf": {"s": 4, "kb": 418}, "pdf/tr/ogretmen-teleferik.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-teleferik.pdf": {"s": 5, "kb": 437}, "pdf/tr/ogretmen-otomotiv.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-otomotiv.pdf": {"s": 5, "kb": 437}, "pdf/tr/ogretmen-togg.pdf": {"s": 3, "kb": 420}, "pdf/tr/ogrenci-togg.pdf": {"s": 5, "kb": 438}, "pdf/tr/ogretmen-rayli-sistem.pdf": {"s": 3, "kb": 419}, "pdf/tr/ogrenci-rayli-sistem.pdf": {"s": 5, "kb": 437}};
 
 </script>
   <script>/* assets/js/i18n.js */
 /* Arayüz metinleri (TR / EN) */
 window.UI = {
   tr: {
-    siteAdi: 'Geçmişten Günümüze Bursa\'da STEM',
-    valilik: 'T.C. Bursa Valiliği',
+    siteAdi: 'Bursa STEM Atlası',
     mem: 'Bursa İl Millî Eğitim Müdürlüğü',
     sube: 'Yenilik ve Eğitim Teknolojileri Hizmetleri Şubesi',
     atla: 'İçeriğe atla',
-    nav: { ana: 'Ana Sayfa', izlekler: 'İzlekler', varliklar: 'STEM Varlıkları', harita: 'Harita', ogretmen: 'Öğretmen Köşesi', ogrenci: 'Öğrenci Köşesi', kaynakca: 'Kaynakça', hakkinda: 'Hakkında' },
+    nav: { ana: 'Ana Sayfa', izlekler: 'Temalar', varliklar: 'STEM Varlıkları', harita: 'Harita', ogretmen: 'Öğretmen Köşesi', ogrenci: 'Öğrenci Köşesi', kaynakca: 'Kaynakça', hakkinda: 'Hakkında' },
     menu: 'Menü', kapat: 'Kapat', erisim: 'Erişilebilirlik', dil: 'EN', dilAd: 'English', dilEtiket: 'Dili değiştir: English',
     erisimBaslik: 'Erişilebilirlik ayarları', yaziBoyutu: 'Yazı boyutu', kontrast: 'Yüksek kontrast', aralik: 'Okuma kolaylığı (aralık)', hareket: 'Animasyonları azalt', sifirla: 'Ayarları sıfırla',
     sesli: 'Sesli dinle', durdur: 'Durdur', duraklat: 'Duraklat', devam: 'Devam', hiz: 'Hız', sesYok: 'Tarayıcınızda bu dil için sesli okuma bulunamadı.',
-    kahramanUst: 'Bursa\'nın bilim, teknoloji, mühendislik ve matematik mirası',
-    kahramanBaslik: 'Geçmişten Günümüze <em>Bursa\'da STEM</em>',
-    kahramanGiris: 'İpek böceğinden elektrikli otomobile, kemer taşından roket kademelerine... Bursa\'nın STEM birikimini altı izlekte keşfedin; her yapıyı parçalarına ayırın, inceleyin, yeniden kurun ve sınıfınıza taşıyın.',
-    kesfet: 'İzlekleri keşfet', ogretmenIcin: 'Öğretmenler için',
-    sayiVarlik: 'STEM varlığı', sayiIzlek: 'izlek', sayiKademe: 'eğitim kademesi', sayiPdf: 'indirilebilir PDF',
-    izleklerBaslik: 'Altı izlek, tek bir hikâye', izleklerGiris: 'İzlekler, birbirine bağlı yapıları ve teknolojileri tarihten günümüze bir hat üzerinde sunar. Bir izlek seçin ve gelişim sürecini adım adım izleyin.',
+    kahramanUst: 'Geçmişten günümüze Bursa\'nın bilim, teknoloji, mühendislik ve matematik mirası',
+    kahramanBaslik: 'Bursa <em>STEM Atlası</em>',
+    kahramanGiris: 'İpek böceğinden elektrikli otomobile, kemer taşından roket kademelerine... Bursa\'nın STEM birikimini altı temada keşfedin; her yapıyı parçalarına ayırın, inceleyin, yeniden kurun ve sınıfınıza taşıyın.',
+    kesfet: 'Temaları keşfet', ogretmenIcin: 'Öğretmenler için',
+    sayiVarlik: 'STEM varlığı', sayiIzlek: 'tema', sayiKademe: 'eğitim kademesi', sayiPdf: 'indirilebilir PDF',
+    izleklerBaslik: 'Altı tema, tek bir hikâye', izleklerGiris: 'Temalar, birbirine bağlı yapıları ve teknolojileri tarihten günümüze bir hat üzerinde sunar. Bir tema seçin ve gelişim sürecini adım adım izleyin.',
     varlikSay: 'varlık',
     nasilBaslik: 'Site nasıl kullanılır?',
     nasil: [
-      ['Bir izlek seçin', 'İpek, Su, Toprak ve Yapı, Ateş ve Malzeme, Gökyüzü ve Işık ya da Hareket izleklerinden birini açın.'],
+      ['Bir tema seçin', 'İpek, Su, Toprak ve Yapı, Ateş ve Malzeme, Gökyüzü ve Işık ya da Hareket temalarından birini açın.'],
       ['Yapıyı inceleyin', '3B modele dokunarak parçalarına ayırın; her parçanın görevini bilgi notunda okuyun, 360° döndürün.'],
       ['Yeniden inşa edin', '"İnşa et" modunda parçaları doğru sırayla yerleştirerek mühendislik mantığını keşfedin.'],
       ['Sınıfa taşıyın', 'Her varlık için öğretmen kılavuzu, çalışma kâğıdı ve kes-birleştir etkinliğini PDF olarak indirin.']
     ],
     oneCikan: 'Öne çıkan inceleme', oneCikanGiris: 'Irgandı Köprüsü\'nün kemer taşlarını tek tek ayırın ve kilit taşının neden en son yerleştirildiğini keşfedin.', incele: 'İncele',
-    tumVarliklar: 'Tüm STEM varlıkları', ara: 'Varlık, parça ya da kavram arayın…', araEtiket: 'Arama', tumIzlekler: 'Tüm izlekler', tumDonemler: 'Tüm dönemler', tumAlanlar: 'Tüm STEM alanları', sonucYok: 'Aramanızla eşleşen varlık bulunamadı.', sonuc: 'sonuç',
-    izlek: 'İzlek', donem: 'Dönem', konum: 'Konum',
+    tumVarliklar: 'Tüm STEM varlıkları', ara: 'Varlık, parça ya da kavram arayın…', araEtiket: 'Arama', tumIzlekler: 'Tüm temalar', tumDonemler: 'Tüm dönemler', tumAlanlar: 'Tüm STEM alanları', sonucYok: 'Aramanızla eşleşen varlık bulunamadı.', sonuc: 'sonuç',
+    izlek: 'Tema', donem: 'Dönem', konum: 'Konum',
     yaklasikKonum: 'yaklaşık konum',
     sekmeler: { genel: 'Genel bakış', inceleme: '3B inceleme', bilim: 'Bilim köşesi', gelisim: 'Gelişim süreci', stem: 'STEM bağlantıları', etkinlik: 'Etkinlik', indir: 'İndir', kaynak: 'Kaynaklar' },
     incelemeBaslik: 'Etkileşimli 3B inceleme', incelemeGiris: 'Modele dokunun ya da "Parçalara ayır" düğmesini kullanın. Ayrılan bir parçaya dokunduğunuzda o parçanın görevi bilgi notunda görünür; boş alana ya da aynı parçaya yeniden dokunduğunuzda yapı birleşir. Sürükleyerek döndürebilir, tekerlek ya da iki parmakla yakınlaştırabilirsiniz. Klavyede ok tuşları döndürür, boşluk tuşu yapıyı ayırır ya da birleştirir.',
@@ -7827,7 +7945,7 @@ window.UI = {
     indirBaslik: 'İndirilebilir materyaller', ogretmenPdf: 'Öğretmen kılavuzu', ogrenciPdf: 'Öğrenci çalışma kâğıdı ve kes-birleştir', pdfTr: 'Türkçe PDF', pdfEn: 'İngilizce PDF', sayfa: 'sayfa',
     uygulamaBaslik: 'Etkileşimli uygulama', uygulamaAc: 'Uygulamayı aç',
     kaynakBaslik: 'Kaynaklar', gorselKaynak: 'Görsel', lisans: 'Lisans', gorselYok: 'Bu varlık için henüz fotoğraf eklenmedi; şematik çizim gösteriliyor.', gorselArsiv: 'Proje arşivi', gorselNotu: 'Sitedeki fotoğraflar, Bursa İl Millî Eğitim Müdürlüğü Yenilik ve Eğitim Teknolojileri Hizmetleri Şubesi proje arşivine aittir. Fotoğrafı bulunmayan varlıklar şematik çizimle sunulmuştur.',
-    onceki: 'Önceki', sonraki: 'Sonraki', izlegeDon: 'İzleğe dön',
+    onceki: 'Önceki', sonraki: 'Sonraki', izlegeDon: 'Temaya dön',
     haritaBaslik: 'STEM varlıkları haritası', haritaGiris: 'Varlıkların Bursa üzerindeki konumları. "Yaklaşık" olarak işaretlenen varlıklar bir bölgeyi ya da süreci temsil eder. Harita için internet bağlantısı gerekir.', haritaListe: 'Liste görünümü',
     ogretmenBaslik: 'Öğretmen Köşesi', ogretmenGiris: 'Her STEM varlığı için kademelere uyarlanmış etkinlik, öğretmen kılavuzu, öğrenci çalışma kâğıdı ve kes-birleştir sayfası hazırlanmıştır. Etkinlikler mühendislik tasarım sürecini izler ve Türkiye Yüzyılı Maarif Modeli\'nin bütüncül, beceri temelli yaklaşımıyla ilişkilendirilmiştir.',
     nasilKullan: 'Etkinlikler nasıl kullanılır?', kademe: 'Kademe', tumKademeler: 'Tüm kademeler', etkinlikListesi: 'Etkinlik listesi', varlik: 'Varlık', indirmeler: 'İndirmeler',
@@ -7842,32 +7960,31 @@ window.UI = {
     acKapat: 'Aç/kapat', yeniPencere: '(yeni pencerede açılır)'
   },
   en: {
-    siteAdi: 'STEM in Bursa: Past to Present',
-    valilik: 'Republic of Türkiye — Governorship of Bursa',
+    siteAdi: 'Bursa STEM Atlas',
     mem: 'Bursa Provincial Directorate of National Education',
     sube: 'Innovation and Educational Technologies Services Division',
     atla: 'Skip to content',
-    nav: { ana: 'Home', izlekler: 'Threads', varliklar: 'STEM Assets', harita: 'Map', ogretmen: 'Teachers', ogrenci: 'Students', kaynakca: 'References', hakkinda: 'About' },
+    nav: { ana: 'Home', izlekler: 'Themes', varliklar: 'STEM Assets', harita: 'Map', ogretmen: 'Teachers', ogrenci: 'Students', kaynakca: 'References', hakkinda: 'About' },
     menu: 'Menu', kapat: 'Close', erisim: 'Accessibility', dil: 'TR', dilAd: 'Türkçe', dilEtiket: 'Change language: Türkçe',
     erisimBaslik: 'Accessibility settings', yaziBoyutu: 'Text size', kontrast: 'High contrast', aralik: 'Reading ease (spacing)', hareket: 'Reduce animation', sifirla: 'Reset settings',
     sesli: 'Listen', durdur: 'Stop', duraklat: 'Pause', devam: 'Resume', hiz: 'Speed', sesYok: 'No speech voice was found for this language in your browser.',
-    kahramanUst: 'Bursa\'s heritage of science, technology, engineering and mathematics',
-    kahramanBaslik: 'STEM in Bursa: <em>Past to Present</em>',
-    kahramanGiris: 'From the silkworm to the electric car, from voussoirs to rocket stages... Explore Bursa\'s STEM heritage through six threads: take each structure apart, study it, rebuild it and bring it into your classroom.',
-    kesfet: 'Explore the threads', ogretmenIcin: 'For teachers',
-    sayiVarlik: 'STEM assets', sayiIzlek: 'threads', sayiKademe: 'school levels', sayiPdf: 'downloadable PDFs',
-    izleklerBaslik: 'Six threads, one story', izleklerGiris: 'Threads present connected structures and technologies along a line from history to today. Pick one and follow its development step by step.',
+    kahramanUst: 'Bursa\'s heritage of science, technology, engineering and mathematics, from past to present',
+    kahramanBaslik: 'Bursa <em>STEM Atlas</em>',
+    kahramanGiris: 'From the silkworm to the electric car, from voussoirs to rocket stages... Explore Bursa\'s STEM heritage through six themes: take each structure apart, study it, rebuild it and bring it into your classroom.',
+    kesfet: 'Explore the themes', ogretmenIcin: 'For teachers',
+    sayiVarlik: 'STEM assets', sayiIzlek: 'themes', sayiKademe: 'school levels', sayiPdf: 'downloadable PDFs',
+    izleklerBaslik: 'Six themes, one story', izleklerGiris: 'Themes present connected structures and technologies along a line from history to today. Pick one and follow its development step by step.',
     varlikSay: 'assets',
     nasilBaslik: 'How to use this site',
     nasil: [
-      ['Choose a thread', 'Open Silk, Water, Earth and Structure, Fire and Materials, Sky and Light, or Motion.'],
+      ['Choose a theme', 'Open Silk, Water, Earth and Structure, Fire and Materials, Sky and Light, or Motion.'],
       ['Explore the structure', 'Tap the 3D model to take it apart, read what each part does and rotate it 360°.'],
       ['Rebuild it', 'In "Build" mode, place the parts in the right order and discover the engineering logic.'],
       ['Take it to class', 'Download the teacher guide, worksheet and cut-and-assemble activity as PDFs.']
     ],
     oneCikan: 'Featured exploration', oneCikanGiris: 'Take apart the voussoirs of Irgandı Bridge one by one and discover why the keystone goes in last.', incele: 'Explore',
-    tumVarliklar: 'All STEM assets', ara: 'Search assets, parts or concepts…', araEtiket: 'Search', tumIzlekler: 'All threads', tumDonemler: 'All periods', tumAlanlar: 'All STEM fields', sonucYok: 'No assets match your search.', sonuc: 'results',
-    izlek: 'Thread', donem: 'Period', konum: 'Location',
+    tumVarliklar: 'All STEM assets', ara: 'Search assets, parts or concepts…', araEtiket: 'Search', tumIzlekler: 'All themes', tumDonemler: 'All periods', tumAlanlar: 'All STEM fields', sonucYok: 'No assets match your search.', sonuc: 'results',
+    izlek: 'Theme', donem: 'Period', konum: 'Location',
     yaklasikKonum: 'approximate location',
     sekmeler: { genel: 'Overview', inceleme: '3D exploration', bilim: 'Science corner', gelisim: 'Development', stem: 'STEM links', etkinlik: 'Activity', indir: 'Downloads', kaynak: 'Sources' },
     incelemeBaslik: 'Interactive 3D exploration', incelemeGiris: 'Tap the model or use "Take apart". Tap a separated part to open a note on its function; tap empty space or the same part again to reassemble. Drag to rotate, use the wheel or two fingers to zoom. On a keyboard, arrow keys rotate and the space bar separates/reassembles.',
@@ -7881,7 +7998,7 @@ window.UI = {
     indirBaslik: 'Downloadable materials', ogretmenPdf: 'Teacher guide', ogrenciPdf: 'Student worksheet and cut-and-assemble', pdfTr: 'PDF in Turkish', pdfEn: 'English PDF', sayfa: 'pages',
     uygulamaBaslik: 'Interactive app', uygulamaAc: 'Open the app',
     kaynakBaslik: 'Sources', gorselKaynak: 'Image', lisans: 'Licence', gorselYok: 'No photo has been added for this asset yet; a schematic illustration is shown.', gorselArsiv: 'Project archive', gorselNotu: 'Photographs on this site belong to the project archive of the Innovation and Educational Technologies Services Division, Bursa Provincial Directorate of National Education. Assets without a photo are shown with a schematic illustration.',
-    onceki: 'Previous', sonraki: 'Next', izlegeDon: 'Back to thread',
+    onceki: 'Previous', sonraki: 'Next', izlegeDon: 'Back to theme',
     haritaBaslik: 'Map of STEM assets', haritaGiris: 'Locations of the assets in Bursa. Assets marked "approximate" represent an area or a process. The map needs an internet connection.', haritaListe: 'List view',
     ogretmenBaslik: 'Teachers\' Corner', ogretmenGiris: 'Every STEM asset comes with an activity adapted for each school level, a teacher guide, a student worksheet and a cut-and-assemble page. Activities follow the engineering design process and are linked to the holistic, skills-based approach of the Türkiye Century Education Model.',
     nasilKullan: 'How to use the activities', kademe: 'Level', tumKademeler: 'All levels', etkinlikListesi: 'Activity list', varlik: 'Asset', indirmeler: 'Downloads',
@@ -7899,7 +8016,7 @@ window.UI = {
 
 </script>
   <script>/* assets/js/models.js */
-/* Geçmişten Günümüze Bursa'da STEM — Şematik 3B model tanımları
+/* Bursa STEM Atlası — Şematik 3B model tanımları
    Her model, varlığın parça kimlikleriyle (data/*.js -> parcalar) eşleşen gruplar döndürür.
    Modeller öğretim amaçlı şematik temsillerdir; ölçüler orantılı ancak birebir değildir. */
 (function () {
@@ -8265,23 +8382,33 @@ window.UI = {
     };
   };
 
-  M['yesil-cami'] = function (G) {
-    var govde = wallsRect(G, 13, 9, 5, 0.6, '#e2d6bd');
-    var merkez = [G.box(4.4, 0.06, 4.4, 0, 0.03, 0.8, '#d7e7df'), G.prism(0.8, 0.5, 8, 0, 0.25, 0.8, '#f3f3ef'), G.cyl(0.7, 0.7, 0.05, 0, 0.52, 0.8, C.su)];
-    var ey = [G.box(3.2, 4.4, 3.6, -4.4, 2.2, 0.8, '#efe5d0', { o: 0.55 }), G.box(3.2, 4.4, 3.6, 4.4, 2.2, 0.8, '#efe5d0', { o: 0.55 })];
-    var mih = [G.box(4.6, 4.4, 4.2, 0, 2.2, -5.5, '#e7dcc4'), G.box(1.4, 2.4, 0.3, 0, 1.3, -7.5, C.turkuaz)];
-    var mah = [G.box(4.4, 0.25, 1.8, 0, 3.0, 3.6, C.ahsap2), G.box(4.4, 1.0, 0.12, 0, 3.6, 2.75, '#2a9d8f')];
-    var kub = [G.dome(2.3, 0, 5, 0.8, '#4a8f6d'), G.cyl(0.3, 0.3, 0.6, 0, 7.4, 0.8, C.cam), G.dome(1.6, -4.4, 5, 0.8, '#4a8f6d'), G.dome(1.6, 4.4, 5, 0.8, '#4a8f6d'), G.dome(2.1, 0, 4.4, -5.5, '#4a8f6d')];
-    var cini = [];
-    for (var i = 0; i < 10; i++) {
-      var h = G.prism(0.32, 0.06, 6, -2.6 + (i % 5) * 1.3 + (Math.floor(i / 5) % 2) * 0.65, 1.2 + Math.floor(i / 5) * 0.6, -7.62, i % 2 ? C.turkuaz : '#1d6f5a');
-      h.rotation.x = PI / 2; cini.push(h);
+  M['yesil-turbe'] = function (G) {
+    var R = 3.2, A = R * Math.cos(PI / 8), FW = 2 * R * Math.sin(PI / 8), H = 5, Y0 = 0.4, R2 = 2.55, H2 = 1.6, YK = Y0 + H;
+    function sekiz(m) { m.rotation.y = PI / 8; return m; }
+    function yuz(k, m, d) { var a = k * PI / 4; m.position.x += Math.sin(a) * d; m.position.z += Math.cos(a) * d; m.rotation.y = a; return m; }
+    var govde = [sekiz(G.prism(R + 0.6, 0.4, 8, 0, 0.2, 0, '#cfc6b3')), sekiz(G.prism(R, H, 8, 0, Y0 + H / 2, 0, '#ece6d8')), sekiz(G.prism(R + 0.15, 0.25, 8, 0, YK + 0.12, 0, '#e4ddcd'))];
+    var cini = [], pen = [], kapi = [];
+    for (var k = 0; k < 8; k++) {
+      cini.push(yuz(k, G.box(FW * 0.84, H - 0.6, 0.06, 0, Y0 + H / 2, 0, '#2fb3b0'), A + 0.03));
+      pen.push(yuz(k, G.box(FW * 0.36, 0.9, 0.08, 0, Y0 + 3.85, 0, '#26363d'), A + 0.07));
+      pen.push(yuz(k, G.box(FW * 0.5, 0.14, 0.1, 0, Y0 + 3.33, 0, '#f3f0e8'), A + 0.08));
+      if (k === 0) continue;
+      pen.push(yuz(k, G.box(FW * 0.42, 1.15, 0.08, 0, Y0 + 1.75, 0, '#26363d'), A + 0.07));
+      pen.push(yuz(k, G.box(FW * 0.58, 0.16, 0.12, 0, Y0 + 1.12, 0, '#f3f0e8'), A + 0.08));
+      pen.push(yuz(k, G.box(FW * 0.58, 0.16, 0.12, 0, Y0 + 2.4, 0, '#f3f0e8'), A + 0.08));
     }
-    for (var k = 0; k < 6; k++) { var t = G.prism(0.3, 0.06, 6, -6.32, 0.8 + (k % 3) * 0.6, -1 + Math.floor(k / 3) * 1.6, C.turkuaz); t.rotation.z = PI / 2; cini.push(t); }
+    kapi.push(yuz(0, G.box(FW * 0.8, 3.0, 0.22, 0, Y0 + 1.5, 0, '#f3f0e8'), A + 0.1));
+    kapi.push(yuz(0, G.box(FW * 0.38, 1.9, 0.1, 0, Y0 + 0.95, 0, C.ahsap), A + 0.25));
+    var kas = [sekiz(G.prism(R2, H2, 8, 0, YK + 0.25 + H2 / 2, 0, '#8fd8d3')), sekiz(G.prism(R2 + 0.12, 0.18, 8, 0, YK + 0.25 + H2, 0, '#e4ddcd'))];
+    var A2 = R2 * Math.cos(PI / 8), FW2 = 2 * R2 * Math.sin(PI / 8);
+    for (var n = 0; n < 8; n++) kas.push(yuz(n, G.box(FW2 * 0.3, 0.6, 0.06, 0, YK + 0.25 + H2 / 2, 0, '#26363d'), A2 + 0.03));
+    var YD = YK + 0.25 + H2 + 0.09;
+    var kub = [G.dome(R2 * 0.97, 0, YD, 0, C.kursun)];
+    var alem = [G.cyl(0.05, 0.05, 0.9, 0, YD + R2 * 0.97 + 0.45, 0, '#c9a33b'), G.sphere(0.14, 0, YD + R2 * 0.97 + 0.35, 0, '#c9a33b'), G.sphere(0.1, 0, YD + R2 * 0.97 + 0.65, 0, '#c9a33b')];
     return {
-      parts: { govde: govde, merkez: merkez, eyvanlar: ey, mihrapeyvani: mih, mahfil: mah, kubbeler: kub, ciniler: cini },
-      explode: { govde: [0, 0, 0], merkez: [0, -0.4, 0], eyvanlar: [0, 0, 0], mihrapeyvani: [0, 0, -4], mahfil: [0, 2.6, 3], kubbeler: [0, 6.5, 0], ciniler: [0, 0, -7] },
-      cam: 26
+      parts: { govde: govde, kapi: kapi, pencereler: pen, ciniler: cini, kasnak: kas, kubbe: kub, alem: alem },
+      explode: { govde: [0, 0, 0], kapi: [0, 0, 4], pencereler: [4.5, 0, 0], ciniler: [-4.5, 0, 0], kasnak: [0, 3, 0], kubbe: [0, 5.5, 0], alem: [0, 8, 0] },
+      cam: 22
     };
   };
 
@@ -8414,7 +8541,7 @@ window.UI = {
 
 </script>
   <script>/* assets/js/viewer.js */
-/* Geçmişten Günümüze Bursa'da STEM — Etkileşimli 3B inceleme motoru
+/* Bursa STEM Atlası — Etkileşimli 3B inceleme motoru
    Ayrılan/birleşen parçalar, 360° döndürme, bilgi notları ve "İnşa et" modu.
    Three.js r149 (assets/vendor/three.min.js) gerektirir. */
 (function () {
@@ -8743,7 +8870,7 @@ window.UI = {
 
 </script>
   <script>/* assets/js/builders.js */
-/* Geçmişten Günümüze Bursa'da STEM — Etkileşimli inşa ve deney uygulamaları
+/* Bursa STEM Atlası — Etkileşimli inşa ve deney uygulamaları
    kemer (Irgandı), suterazisi, cini (simetri), golge (Karagöz) */
 (function () {
   'use strict';
@@ -9036,7 +9163,7 @@ window.UI = {
 
 </script>
   <script>/* assets/js/app.js */
-/* Geçmişten Günümüze Bursa'da STEM — Uygulama (yönlendirme, sayfalar, erişilebilirlik) */
+/* Bursa STEM Atlası — Uygulama (yönlendirme, sayfalar, erişilebilirlik) */
 (function () {
   'use strict';
   var V = window.VARLIKLAR, IZ = window.IZLEKLER;
@@ -9093,13 +9220,16 @@ window.UI = {
       '<text x="200" y="255" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="19">' + esc(ad.length > 34 ? ad.slice(0, 32) + '…' : ad) + '</text></svg>';
   }
   /* Fotoğraflar depodaki img/ klasöründen okunur: img/<varlık-kimliği>.jpg (yoksa .png). İkisi de yoksa şematik çizim gösterilir. */
-  function resim(v, w, cls) {
+  /* Kartlarda (liste ve ana sayfa), ayrıntılı modeli olan varlıklar için model görseli kullanılır: img/model/<varlık-kimliği>.jpg. Yoksa fotoğrafa döner. */
+  function resim(v, w, cls, model) {
     var alt = t(v.ad);
+    if (model && OZEL_MODEL[v.id]) return '<img src="img/model/' + v.id + '.jpg" alt="' + esc(alt) + ' — 3B model" loading="lazy" decoding="async" data-yedek="' + v.id + '" data-uzanti="model"' + (cls ? ' class="' + cls + '"' : '') + '>';
     return '<img src="img/' + v.id + '.jpg" alt="' + esc(alt) + '" loading="lazy" decoding="async" data-yedek="' + v.id + '" data-uzanti="jpg"' + (cls ? ' class="' + cls + '"' : '') + '>';
   }
   /* Görsel yüklenemezse (çevrim dışı vb.) çizime dön */
   document.addEventListener('error', function (e) {
     var el = e.target; if (el.tagName !== 'IMG' || !el.dataset.yedek) return;
+    if (el.dataset.uzanti === 'model') { el.dataset.uzanti = 'jpg'; el.src = 'img/' + el.dataset.yedek + '.jpg'; return; }
     if (el.dataset.uzanti === 'jpg') { el.dataset.uzanti = 'png'; el.src = 'img/' + el.dataset.yedek + '.png'; return; }
     var v = varlik(el.dataset.yedek); if (!v) return;
     var fig = el.closest('figure'), span = document.createElement('span'); span.innerHTML = cizim(v); el.replaceWith(span.firstChild);
@@ -9109,19 +9239,19 @@ window.UI = {
   /* ---------- Başlık, gezinme, alt bilgi ---------- */
   var SAYFALAR = [['ana', '#/'], ['izlekler', '#/izlekler'], ['varliklar', '#/varliklar'], ['harita', '#/harita'], ['ogretmen', '#/ogretmen'], ['ogrenci', '#/ogrenci'], ['kaynakca', '#/kaynakca'], ['hakkinda', '#/hakkinda']];
   function basliklar() {
-    $('#ust-bant').innerHTML = '<div class="kap"><span>' + esc(u('valilik')) + ' · ' + esc(u('mem')) + '</span><span>' + esc(u('sube')) + '</span></div>';
+    $('#ust-bant').innerHTML = '<div class="kap"><span>' + esc(u('mem')) + '</span><span>' + esc(u('sube')) + '</span></div>';
     $('.atla').textContent = u('atla');
     var nav = SAYFALAR.map(function (p) { return '<a href="' + p[1] + '" data-sayfa="' + p[0] + '">' + esc(u('nav.' + p[0])) + '</a>'; }).join('');
     $('#basl').innerHTML = '<div class="kap">' +
       '<a class="marka" href="#/" aria-label="' + esc(u('siteAdi')) + ' — ' + esc(u('nav.ana')) + '">' +
-      '<img src="img/logo.png" alt="' + esc(u('mem')) + '" onerror="this.remove()">' + AMBLEM +
-      '<span><span class="kurum">' + esc(u('mem')) + '<br>' + esc(u('sube')) + '</span><span class="site-adi">' + esc(u('siteAdi')) + '</span></span></a>' +
+      '<span class="logo-daire"><img src="img/logo-tam.png" alt="Bursa YEĞİTEK — ' + esc(u('mem')) + '"></span>' +
+      '<span class="site-adi">' + esc(u('siteAdi')) + '</span></a>' +
       '<nav class="nav" id="ana-nav" aria-label="' + esc(u('menu')) + '">' + nav + '</nav>' +
       '<div class="arac">' +
       '<button class="btn-ikon" id="dil-btn" lang="' + (S.lang === 'tr' ? 'en' : 'tr') + '" aria-label="' + esc(u('dilEtiket')) + '">' + IKON.dunya + '<span>' + u('dil') + '</span></button>' +
       '<button class="btn-ikon" id="erisim-btn" aria-expanded="false" aria-controls="erisim-panel">' + IKON.erisim + '<span class="etiket">' + esc(u('erisim')) + '</span></button>' +
       '<button class="btn-ikon menu-ac" id="menu-btn" aria-expanded="false" aria-controls="ana-nav">' + IKON.menu + '<span class="sr">' + esc(u('menu')) + '</span></button>' +
-      '</div></div>';
+      '</div><p class="kurum-alt">' + esc(u('mem')) + '<br>' + esc(u('sube')) + '</p></div>';
     $('#dil-btn').onclick = function () { dilDegis(S.lang === 'tr' ? 'en' : 'tr'); };
     $('#erisim-btn').onclick = erisimPanel;
     $('#menu-btn').onclick = function () { menuAc(!$('#ana-nav').classList.contains('acik')); };
@@ -9160,7 +9290,7 @@ window.UI = {
   }
   function altBilgi() {
     $('#alt-bilgi').innerHTML = '<div class="kap">' +
-      '<div><h2>' + esc(u('siteAdi')) + '</h2><p>' + esc(u('valilik')) + '<br>' + esc(u('mem')) + '<br>' + esc(u('sube')) + '</p></div>' +
+      '<div><img class="alt-logo" src="img/logo-tam.png" alt="Bursa YEĞİTEK"><h2>' + esc(u('siteAdi')) + '</h2><p>' + esc(u('mem')) + '<br>' + esc(u('sube')) + '</p></div>' +
       '<div><h2>' + esc(u('nav.izlekler')) + '</h2><ul>' + IZ.map(function (i) { return '<li><a href="#/izlek/' + i.id + '">' + esc(t(i.ad)) + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h2>' + esc(u('menu')) + '</h2><ul>' + SAYFALAR.slice(3).map(function (p) { return '<li><a href="' + p[1] + '">' + esc(u('nav.' + p[0])) + '</a></li>'; }).join('') + '</ul></div>' +
       '<p class="telif">' + (S.lang === 'tr'
@@ -9209,18 +9339,39 @@ window.UI = {
   };
   if (ses.destek) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = function () { }; }
   /* ---------- Varlığa özel ayrıntılı 3B modeller (ayrı sayfa olarak gömülür) ---------- */
-  var OZEL_MODEL = { 'ulu-cami': 'modeller/ulu-cami.html', 'bedesten': 'modeller/bedesten.html', 'cumalikizik': 'modeller/cumalikizik.html' };
+  var OZEL_MODEL = { 'ulu-cami': 'modeller/ulu-cami.html', 'bedesten': 'modeller/bedesten.html', 'cumalikizik': 'modeller/cumalikizik.html', 'irgandi': 'modeller/irgandi.html', 'koza-han': 'modeller/koza-han.html', 'saat-kulesi': 'modeller/saat-kulesi.html', 'teleferik': 'modeller/teleferik.html', 'yesil-turbe': 'modeller/yesil-turbe.html', 'merinos': 'modeller/merinos.html', 'guhem': 'modeller/guhem.html', 'karagoz': 'modeller/karagoz.html', 'iznik-cini': 'modeller/iznik-cini.html', 'su-terazisi': 'modeller/su-terazisi.html', 'uluabat': 'modeller/uluabat.html', 'darussifa': 'modeller/darussifa.html', 'ipek-dokuma': 'modeller/ipek-dokuma.html', 'ipek-bocegi': 'modeller/ipek-bocegi.html', 'teknik-tekstil': 'modeller/teknik-tekstil.html', 'eski-kaplica': 'modeller/eski-kaplica.html', 'termal-kaynak': 'modeller/termal-kaynak.html', 'uludag': 'modeller/uludag.html', 'otomotiv': 'modeller/otomotiv.html', 'togg': 'modeller/togg.html', 'rayli-sistem': 'modeller/rayli-sistem.html' };
   function ozelSecici(v) {
     var yol = OZEL_MODEL[v.id]; if (!yol) return '';
     var tr = S.lang === 'tr';
     return '<div class="model-sec" role="group" aria-label="' + (tr ? 'Model türü' : 'Model type') + '">' +
       '<button type="button" class="btn btn-kucuk btn-ana" data-ms="ozel" aria-pressed="true">' + (tr ? 'Ayrıntılı mimari model' : 'Detailed architectural model') + '</button>' +
       '<button type="button" class="btn btn-kucuk btn-ikinci" data-ms="parca" aria-pressed="false">' + (tr ? 'Parça modeli: ayır, birleştir, inşa et' : 'Parts model: take apart, assemble, build') + '</button></div>' +
-      '<div class="ozel-model" id="ozel-model"><iframe src="' + yol + '" title="' + esc(t(v.ad)) + (tr ? ' — etkileşimli 3B mimari model' : ' — interactive 3D architectural model') + '" loading="lazy" allowfullscreen></iframe>' +
+      '<div class="ozel-model" id="ozel-model"><iframe src="' + yol + '" title="' + esc(t(v.ad)) + (tr ? ' — etkileşimli 3B mimari model' : ' — interactive 3D architectural model') + '" loading="lazy" allow="camera; fullscreen" allowfullscreen></iframe>' +
       '<p class="ozel-not">' + (tr ? 'Bu ayrıntılı model öğretim amacıyla hazırlanmıştır; ölçüler ve ayrıntılar yaklaşıktır. ' : 'This detailed model was made for teaching; dimensions and details are approximate. ') +
       '<a href="' + yol + '" target="_blank" rel="noopener">' + (tr ? 'Modeli yeni sekmede aç' : 'Open the model in a new tab') + '</a></p></div>';
   }
   var OZEL_DUGME = {
+    'koza-han': { tr: '"Odaları göster" düğmesi, çatıyı ve revak kubbelerini kaldırarak revakların arkasına dizilmiş odaları gösterir.', en: 'The "Odaları göster" button lifts the roofs and arcade domes to show the rooms lined up behind the arcades.' },
+    'saat-kulesi': { tr: '"İçini göster" düğmesi, kulenin iki yüzünü saydamlaştırarak 89 basamaklı merdiveni, ağırlıkla çalışan saat düzeneğini ve sarkacı gösterir.', en: 'The "İçini göster" button makes two faces of the tower transparent to show the 89-step staircase, the weight-driven clock mechanism and the pendulum.' },
+    'teleferik': { tr: '"İstasyonun içi" düğmesi, istasyonun çatısını saydamlaştırarak motoru, büyük tahrik makarasını ve kabinlerin halattan ayrılıp yavaşladığı rayı gösterir. "Kabini izle" görünümünde kamera hareket eden bir kabini takip eder.', en: 'The "İstasyonun içi" button makes the station roof transparent to show the motor, the large drive wheel and the rail where cabins detach from the rope and slow down. In the "Kabini izle" view the camera follows a moving cabin.' },
+    'yesil-turbe': { tr: 'Model yalnızca türbenin dış görünüşünü gösterir. "Döşeme deseni" düğmesi, türbenin sekizgen planını ve sekizgenlerle karelerden oluşan 4.8.8 döşeme desenini terasa serer.', en: 'The model shows only the exterior of the tomb. The "Döşeme deseni" button lays out the octagonal plan and the 4.8.8 tiling of octagons and squares on the terrace.' },
+    'merinos': { tr: 'Model, fabrikanın elektrik santralini gösterir. "İçini göster" düğmesiyle kazanı, buhar borularını, türbinleri ve jeneratörleri görebilir; kömürden elektriğe uzanan enerji zincirini kürecikler hâlinde izleyebilirsiniz.', en: 'The model shows the factory power plant. With "İçini göster" you can see the boiler, steam pipes, turbines and generators, and follow the energy chain from coal to electricity as moving dots.' },
+    'guhem': { tr: 'Model, GUHEM binasını gösterir. "İçini göster" düğmesiyle sergi alanlarını görebilirsiniz: tavandan asılı uçaklar, helikopter, uzay kapsülleri, gezegenler ve bu sayfadaki parça modeliyle aynı bölümlere sahip temsilî bir roket.', en: 'The model shows the GUHEM building. With "İçini göster" you can see the exhibition areas: hanging aircraft, a helicopter, space capsules, planets and a representative rocket with the same parts as the parts model on this page.' },
+    'karagoz': { tr: 'Model, Karagöz Müzesi\'ni gösterir. "İçini göster" düğmesiyle bir gölge oyunu sahnesini inceleyebilirsiniz: perde, ışık kaynağı, eklemli figür ve oynatma çubukları. Figür perdeye yaklaşıp uzaklaştıkça perdedeki renkli gölgesinin boyu değişir; "Perde" ve "Perde arkası" görünümleriyle iki tarafı karşılaştırın.', en: 'The model shows the Karagöz Museum. With "İçini göster" you can study a shadow-play stage: screen, light source, jointed figure and control rods. As the figure moves towards and away from the screen, the size of its coloured shadow changes; compare both sides with the "Perde" and "Perde arkası" views.' },
+    'iznik-cini': { tr: 'Model bir çini atölyesi sahnesidir. "Katmanlara ayır" düğmesi masadaki çiniyi yedi katmanına ayırır; "Simetri" görünümü ayna ve dönme eksenlerini, "Desen tekrarı" görünümü ise aynı kare çininin tekrarlanarak nasıl kesintisiz bir desen oluşturduğunu gösterir.', en: 'The model is a tile workshop scene. "Katmanlara ayır" separates the tile on the table into its seven layers; the "Simetri" view shows mirror and rotation axes, and "Desen tekrarı" shows how copies of one square tile form a seamless pattern.' },
+    'su-terazisi': { tr: 'Model, kaynaktan çeşmeye uzanan kısaltılmış bir su yolunu gösterir. "Su yolunu göster" düğmesiyle toprağın altındaki künkleri, kuledeki yükselen ve inen boruları, akan suyu ve basınç çizgisini görebilirsiniz; cam gözlem borularındaki su, bileşik kaplar ilkesini gösterir.', en: 'The model shows a shortened water line from a spring to fountains. With "Su yolunu göster" you can see the buried clay pipes, the rising and falling pipes in the tower, the flowing water and the pressure line; water in the glass observation tubes shows the principle of communicating vessels.' },
+    'uluabat': { tr: 'Bu varlıkta göl yerine bir tasarım etkinliği yer alır: Uluabat Gölü\'nün yüzeyini temizleyen, güneş enerjili bir tekneyi sürün; kol açısını, hızı ve elek gözünü değiştirerek toplanan ve kaçan atıkları, elek tıkanmasını ve bataryayı ölçün. Tekneyi klavyeyle, ekrandaki oklarla ya da "El ile sür" düğmesiyle kameradan el hareketinizle yönetebilirsiniz. "Süzgeci aç" düğmesi, sazlıktan esinlenen süzgecin katmanlarını gösterir.', en: 'Instead of the lake, this asset features a design activity: drive a solar-powered boat that cleans the surface of Lake Uluabat; change the boom angle, speed and mesh size, and measure collected and escaped litter, mesh clogging and battery. Steer with the keyboard, the on-screen arrows or, with "El ile sür", your hand via the camera. "Süzgeci aç" shows the layers of the reed-bed-inspired filter.' },
+    'darussifa': { tr: 'Model, avlunun çevresine dizilmiş hasta odalarını, revakları, kubbeli salonu ve bacaları gösterir. "İçini göster" düğmesiyle bir hasta odasında havalandırma deneyi yapabilirsiniz: yalnız avlu penceresi, karşılıklı pencereler ve ocak bacası düzenlerinde kirli havanın ne kadar sürede yenilendiğini karşılaştırın.', en: 'The model shows the patient rooms around the courtyard, the arcades, the domed hall and the chimneys. With "İçini göster" you can run a ventilation experiment in a patient room: compare how quickly stale air is replaced with only the courtyard window open, with opposite windows open, and with the fireplace chimney as well.' },
+    'ipek-dokuma': { tr: 'Model, çözgü ipliklerini delikli kartlarla tek tek kaldıran jakarlı bir dokuma tezgâhını gösterir. "Desen paneli"nde 0–1 kodlarıyla kendi deseninizi yazın ya da hazır örgülerden (bez ayağı, dimi, saten, elmas, lale motifi) birini seçin; tezgâh deseni sıra sıra dokur. Atkı rengini doğal boyalardan seçebilir, uzun atlamaların kumaşı nasıl gevşettiğini ölçebilirsiniz.', en: 'The model shows a Jacquard loom that lifts each warp thread individually with punched cards. In the "Desen paneli" write your own pattern in 0–1 code or pick a ready weave (plain, twill, satin, diamond, tulip motif); the loom weaves it row by row. Choose the weft colour from natural dyes and measure how long floats loosen the fabric.' },
+    'ipek-bocegi': { tr: 'Model, ipek böceğinin yaşam döngüsünü evre evre gösterir: yumurta, tırtıl, koza örme, pupa ve kelebek. "İçini göster" düğmesi kozayı ortadan keserek pupayı ve iplik katmanlarını, büyüteçte de fibroin ve serisin katmanlarını gösterir. "İpek çekme" görünümünde kozalardan çekilen ipliğin uzunluğunu çıkrığın tur sayısından hesaplayabilirsiniz.', en: 'The model shows the silkworm life cycle stage by stage: egg, larva, cocoon spinning, pupa and moth. "İçini göster" cuts the cocoon open to reveal the pupa and thread layers, and the magnifier shows the fibroin and sericin layers. In the "İpek çekme" view you can calculate the reeled thread length from the number of reel turns.' },
+    'rayli-sistem': { tr: 'Model, çim yataklı çift hatlı bir tramvay caddesini, durakları, katener sistemini ve hatta çalışan iki tramvayı gösterir. Bakım deposundaki tramvayda bojileri, cer motorlarını ve pantografı inceleyin; sarı noktalar elektriğin katenerden raylara uzanan yolunu gösterir. "Hattı planla" ile durakları seçin, hızı ve sefer aralığını değiştirin; yolculuk süresini, hizmet verilen kişi sayısını, kapasiteyi ve gereken tramvay sayısını hedeflerle karşılaştırın.', en: 'The model shows a double-track tram street on a grass bed with stops, the overhead line and two trams in service. Study the bogies, traction motors and pantograph on the tram in the depot; yellow dots show the current path from the overhead wire to the rails. With "Hattı planla", choose stops and change speed and headway; compare trip time, people served, capacity and number of trams needed against the goals.' },
+    'togg': { tr: 'Otomotiv modelinin devamı olan bu modelde elektrikli bir aracın "kaykay" platformu üzerinde nasıl kurulduğunu izleyin: batarya ve soğutma, motor ve invertör, tekerlekler, en son gövde, şarj soketi ve sensörler. Sergideki araçta gövde yukarı kaldırılmıştır. "Menzil laboratuvarı" ile batarya, güzergâh, hız, yolcu, klima ve rejeneratif freni değiştirin; tüketimi, menzili ve enerjinin nereye gittiğini grafikte görün. "Aracı izle" görünümünde enerjinin bataryadan tekerleğe ve frenlerken bataryaya geri akışını izleyin.', en: 'Continuing the automotive model, watch an electric car being built on a "skateboard" platform: battery and cooling, motor and inverter, wheels, then body, charging socket and sensors. On the display car the body is lifted. In the range lab, change battery, route, speed, passengers, air conditioning and regenerative braking; see consumption, range and where the energy goes. In the follow view, watch energy flow from battery to wheels and back to the battery when braking.' },
+    'otomotiv': { tr: 'Model, bir otomobil montaj hattını gösterir: araçlar istasyonlar boyunca ilerler ve her istasyonda şasi, akslar, tekerlekler, motor, şanzıman, koltuklar, gövde ve camlar eklenir. Kalite kontrol tünelindeki araçta parçaları tek tek inceleyin. "Hattı dengele" ile istasyon sayısını seçin, görevleri istasyonlara dağıtın ve robot ekleyin; darboğazı, çevrim süresini, saatlik üretimi ve hat dengesini grafikte izleyerek saatte 40 araç hedefine ulaşmaya çalışın.', en: 'The model shows a car assembly line: cars move through the stations and the chassis, axles, wheels, engine, gearbox, seats, body and windows are added. Study each part on the car in the quality-control tunnel. With "Hattı dengele", choose the number of stations, assign tasks and add a robot; follow the bottleneck, cycle time, hourly output and line balance on the chart and try to reach 40 cars an hour.' },
+    'uludag': { tr: 'Model, Teferrüç\'ten Kadıyayla ve Sarıalan üzerinden Oteller Bölgesi\'ne uzanan teleferik hattını Uludağ\'ın bitki kuşakları üzerinde gösterir. "Hattı tasarla" ile direk sayısını, direk boyunu ve halat gerginliğini değiştirin; sarkmayı, ağaçların üstündeki güvenlik payını ve direk yüklerini grafikte izleyin. "Kapasite ve enerji" sekmesinde halat hızı ve kabin aralığıyla saatlik kapasiteyi, yolculuk süresini ve motor gücünü hesaplayıp gerçek hatla karşılaştırın.', en: 'The model shows the gondola line from Teferrüç via Kadıyayla and Sarıalan to the Hotels Area over Uludağ\'s vegetation belts. With "Hattı tasarla", change the number and height of towers and the rope tension; follow sag, safety clearance above the trees and tower loads on the graph. In the capacity and energy tab, use rope speed and cabin spacing to calculate hourly capacity, trip time and motor power, and compare with the real line.' },
+    'termal-kaynak': { tr: 'Model, Uludağ\'dan Çekirge\'ye uzanan şematik bir yer kesitidir. Kesit yüzünde kar ve yağmur suyunun geçirgen kayaçtan süzülüp derinde ısınmasını ve fay hattı boyunca yükselmesini izleyin. "Deneyleri göster" ile Sondaj deneyinde üç kuyuda derinlik–sıcaklık grafiği çizin; Boru hattı deneyinde kaynak, boru uzunluğu ve yalıtımı değiştirerek suyun otele kaç derecede ulaştığını karşılaştırın.', en: 'The model is a schematic cross-section from Uludağ to Çekirge. On the cut face, follow snowmelt and rain seeping through permeable rock, warming at depth and rising along the fault. With "Deneyleri göster", plot depth–temperature graphs at three wells in the drilling experiment; in the pipeline experiment, change the spring, pipe length and insulation and compare how warm the water reaches the hotel.' },
+    'eski-kaplica': { tr: 'Model, kubbeli bir hamamın soğukluk, ılıklık ve sıcaklık bölümlerini gösterir. "İçini göster" ile duvarların ardındaki sütunları, havuzu ve kubbedeki yoğuşmayı inceleyin. "Isıyı Kaçırmayan Oda" panelinde kubbe ya da düz tavan, fil gözü sayısı ve kapıyı değiştirip sıcak suyu kesin; odanın soğuma eğrilerini grafikte karşılaştırın.', en: 'The model shows the cold, warm and hot rooms of a domed bath. Use "İçini göster" to see the columns, pool and condensation on the dome. In the "Isıyı Kaçırmayan Oda" panel, change dome or flat ceiling, the number of skylights and the door, cut the hot water and compare cooling curves on the graph.' },
+    'teknik-tekstil': { tr: 'Model bir kumaş test laboratuvarıdır. Paneldeki katmanları (su itici kaplama, dış kumaş, gözenekli zar ya da kapalı film, astar, iletken iplik ve sensör) seçin; üstten yağmur, alttan ter buharı gönderin. Su geçirmezlik, nefes alabilirlik, kâğıdın ıslanması ve içerideki nem ölçülür; "Testi kaydet" ile tasarımları tabloda karşılaştırabilirsiniz.', en: 'The model is a fabric test lab. Choose layers in the panel (water-repellent coating, outer fabric, porous membrane or solid film, lining, conductive yarn and sensor); send rain from above and sweat vapour from below. Waterproofing, breathability, paper wetness and inner humidity are measured; compare designs in a table with "Testi kaydet".' },
+    'irgandi': { tr: '"Kemer taşları" düğmesi, çarşıyı kaldırıp taş gövdeyi saydamlaştırarak kemer taşlarını, kilit taşını ve yükün ayaklara nasıl aktarıldığını gösterir.', en: 'The "Kemer taşları" button lifts the market and makes the stone body transparent to show the voussoirs, the keystone and how the load travels to the abutments.' },
     'cumalikizik': { tr: '"Ahşap iskelet" düğmesi, bir evin üst katındaki sıvayı saydamlaştırarak ahşap iskeleti ve kerpiç dolguyu gösterir.', en: 'The "Ahşap iskelet" button makes the plaster of one house transparent to show the timber frame and mud-brick infill.' }
   };
   function ozelGiris(id) {
@@ -9252,7 +9403,7 @@ window.UI = {
     return '<span class="stem-rozet" aria-label="STEM">' + ad.map(function (a, i) { return v.stem[a] ? '<span class="' + cls[i] + '" title="' + esc(t(window.STEM_ALANLARI[a])) + '">' + k[i] + '</span>' : ''; }).join('') + '</span>';
   }
   function varlikKart(v) {
-    return '<a class="kart varlik-kart" href="#/varlik/' + v.id + '"><div class="gorsel">' + resim(v, 640) + '<span class="donem">' + esc(t(v.yil)) + '</span></div>' +
+    return '<a class="kart varlik-kart" href="#/varlik/' + v.id + '"><div class="gorsel">' + resim(v, 640, '', true) + '<span class="donem">' + esc(t(v.yil)) + '</span></div>' +
       '<div class="icerik"><h3>' + esc(t(v.ad)) + '</h3><p>' + esc(t(v.ozet)) + '</p><div class="alt-satir"><span class="etiket-kutu" style="background:' + izlek(v.izlek).renk + '1a;color:' + izlek(v.izlek).renk + '">' + esc(t(izlek(v.izlek).ad)) + '</span>' + stemRozet(v) + '</div></div></a>';
   }
   function izlekKart(i) {
@@ -9264,20 +9415,13 @@ window.UI = {
   /* ---------- Sayfalar ---------- */
   function sAna() {
     var toplamPdf = V.length * 2;
-    var dag = '<svg class="daglar" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V78l120-26 90 18 140-52 110 40 120-22 160 48 130-44 120 30 150-58 120 46 180-24v86z" fill="#fbfaf6"/><path d="M0 120V96l160-14 140 10 200-30 180 26 160-18 220 22 180-12 200 16v24z" fill="#fbfaf6"/></svg>';
-    var sanat = '<svg class="kahraman-sanat" viewBox="0 0 420 360" role="img" aria-label="' + esc(S.lang === 'tr' ? 'Uludağ önünde kemer, kubbe, koza ve teleferikten oluşan çizim' : 'Illustration of an arch, dome, cocoon and gondola in front of Uludağ') + '">' +
-      '<path d="M0 260 L80 170 L130 200 L210 90 L290 190 L340 150 L420 230 L420 360 L0 360Z" fill="#cfe3d4"/><path d="M190 115 L210 90 L232 118 L220 112 L210 122 L200 112Z" fill="#fff"/>' +
-      '<path d="M40 30 L380 70" stroke="#4a5a50" stroke-width="2"/><g transform="translate(250 52)"><line x1="10" y1="0" x2="10" y2="16" stroke="#4a5a50" stroke-width="2"/><rect x="-6" y="16" width="32" height="26" rx="5" fill="#c0392b"/><rect x="-2" y="20" width="24" height="10" rx="2" fill="#bfe3f0"/></g>' +
-      '<g transform="translate(40 200)"><rect x="0" y="40" width="200" height="16" fill="#a99b83"/><path d="M20 120 V60 a80 80 0 0 1 160 0 V120" fill="none" stroke="#d8ccb2" stroke-width="22"/><path d="M78 0h44v40H78z" fill="#9a6a3c"/><path d="M128 4h44v36h-44z" fill="#9a6a3c"/><path d="M28 4h44v36H28z" fill="#9a6a3c"/><path d="M14 4 L100 -26 L186 4Z" fill="#b5523b"/></g>' +
-      '<g transform="translate(290 210)"><rect x="0" y="40" width="110" height="70" fill="#e2d6bd"/><path d="M10 40 a45 45 0 0 1 90 0Z" fill="#4a8f6d"/><rect x="48" y="0" width="14" height="10" fill="#bfe3f0"/><rect x="40" y="70" width="30" height="40" rx="15" fill="#2aa198"/></g>' +
-      '<g transform="translate(70 300)"><ellipse cx="0" cy="0" rx="30" ry="20" fill="#fffaf0" stroke="#d9c8a0" stroke-width="2"/><path d="M-20 -8c10 6 30 6 40 0M-24 4c14 6 34 6 48 0" stroke="#e1d2a8" stroke-width="2" fill="none"/></g>' +
-      '<g fill="none" stroke="#b8913b" stroke-width="2"><circle cx="350" cy="110" r="10"/><ellipse cx="350" cy="110" rx="30" ry="10" transform="rotate(-20 350 110)"/></g></svg>';
-    return '<section class="kahraman"><div class="kap"><div><p class="ust-yazi">' + esc(u('kahramanUst')) + '</p><h1 tabindex="-1">' + u('kahramanBaslik') + '</h1><p class="giris">' + esc(u('kahramanGiris')) + '</p>' +
-      '<div class="eylem"><a class="btn btn-ana" href="#/izlekler">' + esc(u('kesfet')) + ' →</a><a class="btn btn-ikinci" href="#/ogretmen">' + esc(u('ogretmenIcin')) + '</a></div></div><div>' + sanat + '</div></div>' + dag + '</section>' +
-      '<div class="kap"><div class="sayilar kart" style="margin-top:-30px;position:relative;z-index:3"><div><strong>' + V.length + '</strong><span>' + esc(u('sayiVarlik')) + '</span></div><div><strong>' + IZ.length + '</strong><span>' + esc(u('sayiIzlek')) + '</span></div><div><strong>4</strong><span>' + esc(u('sayiKademe')) + '</span></div><div><strong>' + toplamPdf + '</strong><span>' + esc(u('sayiPdf')) + '</span></div></div></div>' +
+    return '<section class="kahraman" style="background-image:url(img/kahraman-silu.svg)"><div class="kahraman-ic"><p class="ust-yazi">' + esc(u('kahramanUst')) + '</p><h1 tabindex="-1">' + u('kahramanBaslik') + '</h1>' +
+      '<div class="eylem"><a class="btn btn-ana" href="#/izlekler">' + esc(u('kesfet')) + '</a><a class="btn btn-ana" href="#/ogretmen">' + esc(u('ogretmenIcin')) + '</a></div></div>' +
+      '<span class="kahraman-rozet"><img src="img/logo-amblem.png" alt=""></span></section>' +
+'<div class="kap"><div class="sayilar kart" style="margin-top:84px;position:relative;z-index:3"><div><strong>' + V.length + '</strong><span>' + esc(u('sayiVarlik')) + '</span></div><div><strong>' + IZ.length + '</strong><span>' + esc(u('sayiIzlek')) + '</span></div><div><strong>4</strong><span>' + esc(u('sayiKademe')) + '</span></div><div><strong>' + toplamPdf + '</strong><span>' + esc(u('sayiPdf')) + '</span></div></div></div>' +
       '<section class="bolum"><div class="kap"><p class="ust-yazi">' + esc(u('nav.izlekler')) + '</p><h2>' + esc(u('izleklerBaslik')) + '</h2><p style="max-width:70ch;color:var(--metin-2)">' + esc(u('izleklerGiris')) + '</p><div class="izgara g3" style="margin-top:20px">' + IZ.map(izlekKart).join('') + '</div></div></section>' +
       '<section class="bolum acik"><div class="kap"><h2>' + esc(u('nasilBaslik')) + '</h2><div class="izgara g4 adim-izgara" style="margin-top:16px">' + u('nasil').map(function (a) { return '<div class="kart adim"><h3>' + esc(a[0]) + '</h3><p style="margin:0;color:var(--metin-2)">' + esc(a[1]) + '</p></div>'; }).join('') + '</div></div></section>' +
-      (function () { var v = varlik('irgandi'); return '<section class="bolum"><div class="kap"><div class="kart" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));overflow:hidden"><div class="gorsel" style="min-height:240px;background:var(--yesil-100)">' + resim(v, 900).replace('<img ', '<img style="width:100%;height:100%;object-fit:cover;display:block" ') + '</div><div style="padding:28px"><p class="ust-yazi">' + esc(u('oneCikan')) + '</p><h2>' + esc(t(v.ad)) + '</h2><p style="color:var(--metin-2)">' + esc(u('oneCikanGiris')) + '</p><a class="btn btn-ana" href="#/varlik/irgandi">' + esc(u('incele')) + ' →</a></div></div></div></section>'; })();
+      (function () { var v = varlik('irgandi'); return '<section class="bolum"><div class="kap"><div class="kart" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));overflow:hidden"><div class="gorsel" style="min-height:240px;background:var(--yesil-100)">' + resim(v, 900, '', true).replace('<img ', '<img style="width:100%;height:100%;object-fit:cover;display:block" ') + '</div><div style="padding:28px"><p class="ust-yazi">' + esc(u('oneCikan')) + '</p><h2>' + esc(t(v.ad)) + '</h2><p style="color:var(--metin-2)">' + esc(u('oneCikanGiris')) + '</p><a class="btn btn-ana" href="#/varlik/irgandi">' + esc(u('incele')) + ' →</a></div></div></div></section>'; })();
   }
 
   function sIzlekler() {
@@ -9344,7 +9488,7 @@ window.UI = {
     var html = '<div class="kap"><div class="varlik-bas"><div>' +
       '<nav class="yol" aria-label="breadcrumb"><a href="#/">' + esc(u('nav.ana')) + '</a> / <a href="#/izlek/' + i.id + '">' + esc(t(i.ad)) + '</a> / ' + esc(t(v.ad)) + '</nav>' +
       '<h1 tabindex="-1">' + esc(t(v.ad)) + '</h1>' +
-      '<div class="meta"><span class="etiket-kutu" style="background:' + i.renk + '1a;color:' + i.renk + '">' + esc(t(i.ad)) + '</span><span class="etiket-kutu altin">' + esc(t(v.yil)) + '</span><span class="etiket-kutu gri">' + esc(t(window.DONEMLER[v.donem])) + '</span>' + stemRozet(v) + '</div>' +
+      '<div class="meta"><span class="etiket-kutu" style="background:' + i.renk + '1a;color:' + i.renk + '">' + esc(t(i.ad)) + '</span><span class="etiket-kutu altin">' + esc(t(v.yil)) + '</span>' + (t(window.DONEMLER[v.donem]) === t(v.yil) ? '' : '<span class="etiket-kutu gri">' + esc(t(window.DONEMLER[v.donem])) + '</span>') + '' + stemRozet(v) + '</div>' +
       '<div id="ozet-metin"><p style="font-size:1.06rem">' + esc(t(v.ozet)) + '</p></div>' + sesBtn('ozet-metin') +
       '<p style="margin-top:16px"><strong>' + esc(u('muhAlanlari')) + ':</strong></p><p>' + v.muh.map(function (m) { return '<span class="etiket-kutu">' + esc(t(m)) + '</span>'; }).join(' ') + '</p>' +
       '</div><div>' + foto + '</div></div></div>' +
@@ -9538,9 +9682,9 @@ window.UI = {
     var tr = S.lang === 'tr';
     return '<section class="bolum"><div class="kap" style="max-width:860px"><h1 tabindex="-1">' + esc(u('hakkindaBaslik')) + '</h1>' +
       '<div class="panel"><h2>' + esc(u('siteAdi')) + '</h2><p>' + (tr
-        ? '"Geçmişten Günümüze Bursa\'da STEM", Bursa İl Millî Eğitim Müdürlüğü Yenilik ve Eğitim Teknolojileri Hizmetleri Şubesi tarafından hazırlanan bir dijital öğrenme kaynağıdır. Amacı; öğrencilerin, öğretmenlerin, araştırmacıların, yerel yönetimlerin ve tüm ilgililerin Bursa\'nın bilim, teknoloji, mühendislik ve matematik mirasını tarihten günümüze bir bütün olarak keşfetmesini sağlamaktır.'
-        : '"STEM in Bursa: Past to Present" is a digital learning resource prepared by the Innovation and Educational Technologies Services Division of the Bursa Provincial Directorate of National Education. It helps students, teachers, researchers, local governments and anyone interested explore Bursa\'s heritage of science, technology, engineering and mathematics from history to today.') + '</p>' +
-      '<p>' + (tr ? 'İçerikler altı izlek altında ' + V.length + ' STEM varlığını kapsar. Her varlık; etkileşimli 3B inceleme, gelişim süreci, bilim köşesi, STEM ve mühendislik alanı bağlantıları, kademelere uyarlanmış etkinlik ve Türkçe indirilebilir PDF materyallerle birlikte sunulur.' : 'Content covers ' + V.length + ' STEM assets across six threads. Each asset includes an interactive 3D exploration, development over time, a science corner, STEM and engineering links, a level-adapted activity and downloadable PDF materials (in Turkish).') + '</p></div>' +
+        ? '"Bursa STEM Atlası", Bursa İl Millî Eğitim Müdürlüğü Yenilik ve Eğitim Teknolojileri Hizmetleri Şubesi tarafından hazırlanan bir dijital öğrenme kaynağıdır. Amacı; öğrencilerin, öğretmenlerin, araştırmacıların, yerel yönetimlerin ve tüm ilgililerin Bursa\'nın bilim, teknoloji, mühendislik ve matematik mirasını tarihten günümüze bir bütün olarak keşfetmesini sağlamaktır.'
+        : '"Bursa STEM Atlas" is a digital learning resource prepared by the Innovation and Educational Technologies Services Division of the Bursa Provincial Directorate of National Education. It helps students, teachers, researchers, local governments and anyone interested explore Bursa\'s heritage of science, technology, engineering and mathematics from history to today.') + '</p>' +
+      '<p>' + (tr ? 'İçerikler altı tema altında ' + V.length + ' STEM varlığını kapsar. Her varlık; etkileşimli 3B inceleme, gelişim süreci, bilim köşesi, STEM ve mühendislik alanı bağlantıları, kademelere uyarlanmış etkinlik ve Türkçe indirilebilir PDF materyallerle birlikte sunulur.' : 'Content covers ' + V.length + ' STEM assets across six themes. Each asset includes an interactive 3D exploration, development over time, a science corner, STEM and engineering links, a level-adapted activity and downloadable PDF materials (in Turkish).') + '</p></div>' +
       '<div class="panel"><h2>' + (tr ? 'İçerik ilkeleri' : 'Content principles') + '</h2><ul>' + (tr
         ? '<li>Bilgiler yalnızca resmî kurumların ve uluslararası kuruluşların yayınlarından derlenmiş; kaynaklar her varlık sayfasında belirtilmiştir. Resmî olmayan ve telif hakkı sorunu doğurabilecek kaynaklar kullanılmamıştır.</li><li>Fotoğraflar proje arşivine aittir. Fotoğrafı bulunmayan varlıklar şematik çizimlerle sunulmuştur.</li><li>3B modeller öğretim amacıyla hazırlanmış şematik gösterimlerdir.</li><li>Yapıların ve teknolojilerin zaman içindeki değişimi "gelişim süreci" kavramıyla anlatılmıştır.</li>'
         : '<li>Information was compiled only from publications of official institutions and international organisations, with sources listed on each asset page. Unofficial sources and sources that could raise copyright issues have not been used.</li><li>Photographs belong to the project archive. Assets without a photo are shown with schematic illustrations.</li><li>3D models are schematic teaching representations.</li><li>Changes over time are described as "development".</li>') + '</ul></div>' +
@@ -9581,6 +9725,12 @@ window.UI = {
     S._ilk = true;
   }
   window.addEventListener('hashchange', yonlendir);
+  (function () { // sayfanın başına dön düğmesi
+    var b = document.createElement('button'); b.className = 'yukari'; b.type = 'button'; b.setAttribute('aria-label', S.lang === 'tr' ? 'Sayfanın başına dön' : 'Back to top');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>'; document.body.appendChild(b);
+    b.onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); var m = $('#icerik'); if (m) m.focus({ preventScroll: true }); };
+    window.addEventListener('scroll', function () { b.classList.toggle('gorunur', window.scrollY > 500); }, { passive: true });
+  })();
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if ($('#ana-nav.acik')) menuAc(false); if ($('#erisim-panel')) erisimPanel(); } });
 
   document.documentElement.lang = S.lang;

@@ -64,7 +64,7 @@ Sonradan bir fotoğrafı değiştirmek için aynı adlı yeni dosyayı yüklemen
 | Dosya adı | Varlık | Önerilen kare |
 |---|---|---|
 | `iznik-cini.jpg` | İznik Çinisi | İznik çinisi yakın çekim; mavi, yeşil ve kırmızı renkler |
-| `yesil-cami.jpg` | Yeşil Cami ve Çini Geometrisi | Yeşil Cami'nin çini kaplı mihrabı ya da altıgen çiniler |
+| `yesil-turbe.jpg` | Yeşil Türbe ve Çini Geometrisi | Yeşil Türbe'nin dış cephesi (turkuaz çini kaplı sekizgen gövde ve kubbe) |
 
 ### Gökyüzü ve Işık
 
@@ -80,5 +80,5 @@ Sonradan bir fotoğrafı değiştirmek için aynı adlı yeni dosyayı yüklemen
 |---|---|---|
 | `teleferik.jpg` | Uludağ Teleferiği | Teleferik kabinleri ve halat hattı |
 | `otomotiv.jpg` | Bursa Otomotiv Sanayisi | Tofaş Müzesi'ndeki ilk Murat 124 ya da fabrika (izinle) |
-| `togg.jpg` | Elektrikli Araç: Togg Gemlik | Togg aracı |
+| `togg.jpg` | Elektrikli Araç: TOGG Gemlik | TOGG aracı |
 | `rayli-sistem.jpg` | BursaRay ve Yerli Tramvay İpekböceği | İpekböceği tramvayı ya da BursaRay treni |
