@@ -22,20 +22,21 @@ Bursa'nın tarihten günümüze bilim, teknoloji, mühendislik ve matematik mira
 ```
 index.html              Sitenin tamamı (tema, içerik, parça modelleri, uygulamalar, three.js ve Leaflet de içinde)
 modeller/               24 ayrıntılı 3B model sayfası (her biri tek başına da açılabilir)
-img/                    Varlık fotoğrafları, Bursa YEĞİTEK logosu, ana sayfa silueti
+img/                    Varlık görselleri (3B modellerden), Bursa YEĞİTEK logosu, ana sayfa silueti
 img/model/              Ana sayfa ve varlık kartlarında kullanılan model görselleri
-pdf/tr/                 Öğretmen ve öğrenci PDF'leri (Türkçe)
+pdf/tr/                 Öğretmen ve öğrenci PDF'leri (Türkçe): her varlık için genel kılavuz ve çalışma kâğıdı + okul öncesi, ilkokul, ortaokul ve lise için ayrı öğrenci etkinliği ve öğretmen kılavuzu (240 dosya)
 pdf/manifest.js         PDF listesi
 README.md, FOTOGRAF-REHBERI.md
 ```
 
 ## GitHub Pages'te yayımlama
 
-Pakette yaklaşık 130 dosya vardır. GitHub web arayüzü bir yüklemede en çok 100 dosya kabul ettiği için yüklemeyi **iki adımda** yapın:
+Pakette yaklaşık 340 dosya vardır (bunların 241'i `pdf` klasöründedir). GitHub web arayüzü bir yüklemede en çok 100 dosya kabul ettiği için yüklemeyi **dört adımda** yapın:
 
 1. Deponuzda **Add file → Upload files** sayfasını açın. `index.html`, `README.md`, `FOTOGRAF-REHBERI.md` dosyalarını ve **`img`** ile **`modeller`** klasörlerini birlikte sürükleyip bırakın; "Commit changes" düğmesine basın.
-2. Aynı sayfayı yeniden açıp **`pdf`** klasörünü sürükleyip bırakın ve yeniden "Commit changes" düğmesine basın.
-3. **Settings → Pages** bölümünde Source: "Deploy from a branch", Branch: `main`, klasör: `/ (root)` seçeneklerini seçip kaydedin.
+2. Ayrı verilen `Bursa-STEM-Atlasi-pdf-parcalar.zip` dosyasını açın. `1-genel-ve-okuloncesi` klasörünün içindeki **`pdf`** klasörünü sürükleyip bırakın ve "Commit changes" düğmesine basın.
+3. Aynı işlemi `2-ilkokul-ve-ortaokul` ve `3-lise` klasörlerinin içindeki **`pdf`** klasörleriyle ayrı ayrı yineleyin. Dosyalar deponuzdaki aynı `pdf/tr` klasöründe birleşir.
+4. **Settings → Pages** bölümünde Source: "Deploy from a branch", Branch: `main`, klasör: `/ (root)` seçeneklerini seçip kaydedin.
 
 Dikkat: Klasörleri sürüklerken iç yapıyı koruyun (`img/model`, `pdf/tr`). Dosyanın adı tam olarak `index.html` olmalıdır; Türkçe klavyede yeniden adlandırırken "i" harfi noktasız "ı" olursa (`ındex.html`) site açılmaz.
 
@@ -51,9 +52,9 @@ Varlık metinleri `index.html` içinde, her alan `{ tr: '…', en: '…' }` biç
 
 Bilgiler yalnızca resmî kurumların (bakanlıklar, belediyeler, UNESCO, Ramsar Sekretaryası), ilgili kurum ve kuruluşların kendi sitelerinden derlenmiştir. Vikipedi, ansiklopediler, akademik makaleler, haber siteleri ve görsel arşivleri kaynak olarak kullanılmamıştır.
 
-## Fotoğraflar
+## Varlık görselleri
 
-Site fotoğrafları deponun `img` klasöründen okur (ör. `img/irgandi.jpg`). Fotoğrafı olmayan varlıklarda şematik çizim gösterilir. Dosya adlarının listesi ve kurallar için **FOTOGRAF-REHBERI.md** dosyasına bakın.
+Her varlık sayfasının üstündeki görsel (`img/<varlık-kimliği>.jpg`), o varlığın sitedeki 3B modelinden açık gri stüdyo fonunda üretilmiştir; fotoğraf ya da dış kaynaklı görsel kullanılmamıştır. Görseller `gorsel-sahne/` klasöründeki stüdyo düzeniyle (kaynak paketinde) yeniden üretilebilir. Görseli değiştirmek isterseniz aynı adla yeni bir dosya yüklemeniz yeterlidir; ayrıntılar **FOTOGRAF-REHBERI.md** dosyasındadır.
 
 - Ana sayfadaki Ulu Cami silueti, kurumca sağlanan fotoğraftan hazırlanmış özgün bir vektör çizimdir; fotoğrafın kendisi pakette yer almaz.
 - Harita OpenStreetMap altlığı kullanır (© OpenStreetMap katkıcıları, ODbL).
@@ -91,4 +92,13 @@ Site fotoğrafları deponun `img` klasöründen okur (ör. `img/irgandi.jpg`). F
 - `modeller/togg.html`: Elektrikli Araç: TOGG Gemlik için hazırlanan, otomotiv modelinin devamı olan model; 4 istasyonlu elektrikli araç montaj hattı, gövdesi kaldırılmış kaykay platformu sergisi ve enerji akışı gösterilen test pisti. "Menzil laboratuvarı" panelinde batarya, güzergâh, hız, yolcu, klima ve rejeneratif frenle tüketim, menzil ve enerji dağılımı hesaplanır. Araç belirli bir modeli kopyalamayan temsilî bir tasarımdır. Elektrikli Araç sayfasında aynı şekilde gösterilir.
 - `modeller/rayli-sistem.html`: BursaRay ve Yerli Tramvay İpekböceği için hazırlanan tramvay hattı modeli; çim yataklı çift hat, duraklar, katener sistemi, hatta çalışan iki tramvay ve bakım deposunda parçaları ile elektrik devresi gösterilen tramvay. "Hattı planla" panelinde durak seçimi, hız ve sefer aralığıyla yolculuk süresi, hizmet verilen kişi, kapasite ve gereken tramvay sayısı hesaplanır. Tramvay belirli bir aracı kopyalamayan temsilî bir tasarımdır. BursaRay sayfasında aynı şekilde gösterilir.
 
-Kartlarda (ana sayfa, STEM Varlıkları ve tema sayfaları) ayrıntılı modeli olan varlıklar için `img/model/<varlık-kimliği>.jpg` model görseli kullanılır. Varlık sayfasının üstündeki fotoğraf ise `img/<varlık-kimliği>.jpg` olarak kalır. Model görseli bulunamazsa kart otomatik olarak fotoğrafı gösterir.
+Kartlarda (ana sayfa, STEM Varlıkları ve tema sayfaları) ayrıntılı modeli olan varlıklar için `img/model/<varlık-kimliği>.jpg` model görseli kullanılır. Varlık sayfasının üstündeki görsel ise `img/<varlık-kimliği>.jpg` dosyasıdır. Model görseli bulunamazsa kart otomatik olarak bu görseli gösterir.
+
+## Kademeli etkinlikler
+
+Her varlığın "Etkinlik" bölümünde dört kademe kartı bulunur. Her kademe için ayrı bir öğrenci etkinliği (3–4 sayfa) ve öğretmen kılavuzu (2–3 sayfa) vardır:
+
+- `pdf/tr/ogrenci-<varlık-kimliği>-okuloncesi.pdf`, `-ilkokul`, `-ortaokul`, `-lise`
+- `pdf/tr/ogretmen-<varlık-kimliği>-okuloncesi.pdf`, `-ilkokul`, `-ortaokul`, `-lise`
+
+Öğretmen kılavuzlarında öğrenme çıktıları, Türkiye Yüzyılı Maarif Modeli ilişkisi (kavramsal beceriler, eğilimler, değerler), malzeme ve hazırlık, süreli uygulama akışı, 3B modeli kullanma önerisi, farklılaştırma, güvenlik, aile katılımı, dereceli puanlama anahtarı, cevap anahtarı ve kaynaklar yer alır. Okul öncesi etkinliklerindeki boyama sayfaları sitedeki 3B model görsellerinden üretilmiştir. Etkinliklerdeki temsilî sayısal değerler kılavuzlarda ayrıca belirtilmiştir.

@@ -1,6 +1,8 @@
 # Fotoğraf ekleme rehberi
 
-Site, fotoğrafları deponuzdaki **img** klasöründen okur. Bir varlığın fotoğrafını eklemek için fotoğrafı aşağıdaki tabloda yazan adla kaydedip `img` klasörüne yüklemeniz yeterlidir. Kodda hiçbir değişiklik gerekmez.
+> **Not:** Pakette yer alan 24 varlık görseli, sitedeki 3B modellerden açık gri stüdyo fonunda üretilmiştir. Bu görselleri koruyabilir ya da aşağıdaki kurallara uyarak kendi fotoğraflarınızla değiştirebilirsiniz.
+
+Site, varlık görsellerini deponuzdaki **img** klasöründen okur. Bir varlığın fotoğrafını eklemek için fotoğrafı aşağıdaki tabloda yazan adla kaydedip `img` klasörüne yüklemeniz yeterlidir. Kodda hiçbir değişiklik gerekmez.
 
 ## Kurallar
 
