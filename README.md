@@ -20,7 +20,7 @@ Bursa'nın tarihten günümüze bilim, teknoloji, mühendislik ve matematik mira
 ## Klasör yapısı
 
 ```
-index.html              Sitenin tamamı (tema, içerik, parça modelleri, uygulamalar, three.js ve Leaflet de içinde)
+index.html              Sitenin tamamı (tema, içerik, parça modelleri, uygulamalar, three.js de içinde)
 modeller/               24 ayrıntılı 3B model sayfası (her biri tek başına da açılabilir)
 img/                    Varlık görselleri (3B modellerden), Bursa YEĞİTEK logosu, ana sayfa silueti
 img/model/              Ana sayfa ve varlık kartlarında kullanılan model görselleri
@@ -57,12 +57,10 @@ Bilgiler yalnızca resmî kurumların (bakanlıklar, belediyeler, UNESCO, Ramsar
 Her varlık sayfasının üstündeki görsel (`img/<varlık-kimliği>.jpg`), o varlığın sitedeki 3B modelinden açık gri stüdyo fonunda üretilmiştir; fotoğraf ya da dış kaynaklı görsel kullanılmamıştır. Görseller `gorsel-sahne/` klasöründeki stüdyo düzeniyle (kaynak paketinde) yeniden üretilebilir. Görseli değiştirmek isterseniz aynı adla yeni bir dosya yüklemeniz yeterlidir; ayrıntılar **FOTOGRAF-REHBERI.md** dosyasındadır.
 
 - Ana sayfadaki Ulu Cami silueti, kurumca sağlanan fotoğraftan hazırlanmış özgün bir vektör çizimdir; fotoğrafın kendisi pakette yer almaz.
-- Harita OpenStreetMap altlığı kullanır (© OpenStreetMap katkıcıları, ODbL).
 
 ## Bilinen sınırlar
 
 - 3B modeller öğretim amacıyla hazırlanmış şematik gösterimlerdir; oranlar yaklaşık olarak korunmuştur, ölçüler birebir değildir.
-- "Yaklaşık" olarak işaretlenen harita konumları bir bölgeyi ya da süreci temsil eder.
 - Etkinliklerin dijital tarafı (PDF sayfa düzeni, kes-birleştir geometrisi, uygulamalar) test edilmiştir; sınıf ortamında pilot uygulama yapılması önerilir.
 
 ## Ayrıntılı 3B modeller
@@ -101,4 +99,4 @@ Her varlığın "Etkinlik" bölümünde dört kademe kartı bulunur. Her kademe 
 - `pdf/tr/ogrenci-<varlık-kimliği>-okuloncesi.pdf`, `-ilkokul`, `-ortaokul`, `-lise`
 - `pdf/tr/ogretmen-<varlık-kimliği>-okuloncesi.pdf`, `-ilkokul`, `-ortaokul`, `-lise`
 
-Öğretmen kılavuzlarında öğrenme çıktıları, Türkiye Yüzyılı Maarif Modeli ilişkisi (kavramsal beceriler, eğilimler, değerler), malzeme ve hazırlık, süreli uygulama akışı, 3B modeli kullanma önerisi, farklılaştırma, güvenlik, aile katılımı, dereceli puanlama anahtarı, cevap anahtarı ve kaynaklar yer alır. Okul öncesi etkinliklerindeki boyama sayfaları sitedeki 3B model görsellerinden üretilmiştir. Etkinliklerdeki temsilî sayısal değerler kılavuzlarda ayrıca belirtilmiştir.
+Öğretmen kılavuzlarında öğrenme çıktıları, Türkiye Yüzyılı Maarif Modeli ilişkisi (kavramsal beceriler, eğilimler, değerler), malzeme ve hazırlık, süreli uygulama akışı, 3B modeli kullanma önerisi, farklılaştırma, güvenlik, aile katılımı, dereceli puanlama anahtarı ve cevap anahtarı yer alır. Okul öncesi etkinliklerindeki boyama sayfaları sitedeki 3B model görsellerinden üretilmiştir. Etkinliklerdeki temsilî sayısal değerler kılavuzlarda ayrıca belirtilmiştir.
