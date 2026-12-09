@@ -66,6 +66,26 @@
   }
   @media (prefers-reduced-motion: reduce) { .etiket { transition: none; } }
 </style>
+<style>/*MOBIL-DUZELTME*/
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+  .ust { left: 8px !important; right: 8px !important; top: 8px !important; }
+  .gorunumler { flex-wrap: nowrap !important; overflow-x: auto; max-width: calc(100vw - 16px); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .gorunumler::-webkit-scrollbar, .alt-sol::-webkit-scrollbar { display: none; }
+  .gorunumler .dugme { flex: none; }
+  .alt-sol { left: 8px !important; right: 8px !important; bottom: 8px !important; max-width: none !important; flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; }
+  .alt-sol > * { flex: none; }
+  .alt-sag { right: 8px !important; left: auto !important; top: auto !important; bottom: 62px !important; transform: none; flex-direction: column; padding: 5px !important; gap: 6px !important; }
+  .alt-sag label, .alt-sag input[type=range] { display: none !important; }
+  .alt-sag .dugme { padding: 6px 7px; font-size: 11px; }
+  .yuvarlak { width: 38px; height: 38px; font-size: 18px; }
+  #bilgiAc { top: 62px !important; left: 8px !important; }
+  #bilgi.acik { left: 8px !important; right: 8px !important; width: auto !important; bottom: 62px !important; max-height: 45%; overflow: auto; }
+  #deney, #dengele, #desen, #dongu, #hat, #isi, #kamera, #lab, #menzil, #olcum, #plan, #surus {
+    top: auto !important; bottom: 62px !important; left: 8px !important; right: 58px !important; width: auto !important; max-height: 40% !important; }
+  .etiket { font-size: 11px; }
+}
+</style>
+<style>/*TUVAL-BOYUT*/ #sahne, canvas#sahne { width: 100% !important; height: 100% !important; display: block; }</style>
 </head>
 <body>
 <canvas id="sahne" tabindex="0" aria-label="Bir otomobil montaj hattının ve araç parçalarının döndürülebilir 3B modeli"></canvas>
@@ -105,6 +125,9 @@
 <div class="yardim">Sürükle: döndür • Tekerlek ya da iki parmak: yakınlaştır</div>
 <p class="sr" id="duyuru" aria-live="polite"></p>
 
+<script>/*MOBIL-DUZELTME*/
+window.MOBIL_K = function () { var a = window.innerWidth / Math.max(1, window.innerHeight); return a >= 0.95 ? 1 : Math.min(1.6, 1 + (0.95 - a) * 1.2); };
+</script>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -505,7 +528,7 @@
     var kf = hareketAz ? 1 : 1 - Math.pow(0.002, Math.min(dt, 0.05));
     kam.teta += (hedefKam.teta - kam.teta) * kf; kam.fi += (hedefKam.fi - kam.fi) * kf; kam.r += (hedefKam.r - kam.r) * kf;
     kam.hedef.lerp(hedefKam.hedef, kf);
-    camera.position.set(kam.hedef.x + kam.r * Math.sin(kam.fi) * Math.sin(kam.teta), kam.hedef.y + kam.r * Math.cos(kam.fi), kam.hedef.z + kam.r * Math.sin(kam.fi) * Math.cos(kam.teta));
+    var _k = MOBIL_K(), _r = kam.r * _k; camera.position.set(kam.hedef.x + _r * Math.sin(kam.fi) * Math.sin(kam.teta), kam.hedef.y + _r * Math.cos(kam.fi), kam.hedef.z + _r * Math.sin(kam.fi) * Math.cos(kam.teta)); if (typeof scene !== 'undefined' && scene.fog) { if (scene.fog._n === undefined) { scene.fog._n = scene.fog.near; scene.fog._f = scene.fog.far; } scene.fog.near = scene.fog._n * _k; scene.fog.far = scene.fog._f * _k; if (camera.far < scene.fog.far * 1.3) { camera.far = scene.fog.far * 1.3; camera.updateProjectionMatrix(); } }
     camera.lookAt(kam.hedef);
     // hat zamanlaması: her çevrimde araçlar bir istasyon ilerler (%15'i taşıma, %85'i çalışma)
     if (!hareketAz) simT += dt * HIZ;

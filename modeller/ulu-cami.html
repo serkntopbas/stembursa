@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bursa Ulu Cami — Etkileşimli 3B Model</title>
+<script>/*MOBIL-DUZELTME*/
+window.MOBIL_K = function () { var a = window.innerWidth / Math.max(1, window.innerHeight); return a >= 0.95 ? 1 : Math.min(1.6, 1 + (0.95 - a) * 1.2); };
+</script>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -69,9 +72,40 @@
       html.gomulu header > div:first-child { display: none; }
     html.gomulu header { justify-content: flex-start; }
     html.gomulu #info-card { top: 4rem; }
-    @media (max-width: 640px) { html.gomulu #info-card { display: none; } html.gomulu #reopen-info-btn { display: block; } }
+    
     button:focus-visible, input:focus-visible { outline: 3px solid #2f7d4f; outline-offset: 2px; }
   </style>
+<style>/*MOBIL-DUZELTME*/
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+  .ust { left: 8px !important; right: 8px !important; top: 8px !important; }
+  .gorunumler { flex-wrap: nowrap !important; overflow-x: auto; max-width: calc(100vw - 16px); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .gorunumler::-webkit-scrollbar, .alt-sol::-webkit-scrollbar { display: none; }
+  .gorunumler .dugme { flex: none; }
+  .alt-sol { left: 8px !important; right: 8px !important; bottom: 8px !important; max-width: none !important; flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; }
+  .alt-sol > * { flex: none; }
+  .alt-sag { right: 8px !important; left: auto !important; top: auto !important; bottom: 62px !important; transform: none; flex-direction: column; padding: 5px !important; gap: 6px !important; }
+  .alt-sag label, .alt-sag input[type=range] { display: none !important; }
+  .alt-sag .dugme { padding: 6px 7px; font-size: 11px; }
+  .yuvarlak { width: 38px; height: 38px; font-size: 18px; }
+  #bilgiAc { top: 62px !important; left: 8px !important; }
+  #bilgi.acik { left: 8px !important; right: 8px !important; width: auto !important; bottom: 62px !important; max-height: 45%; overflow: auto; }
+  #deney, #dengele, #desen, #dongu, #hat, #isi, #kamera, #lab, #menzil, #olcum, #plan, #surus {
+    top: auto !important; bottom: 62px !important; left: 8px !important; right: 58px !important; width: auto !important; max-height: 40% !important; }
+  .etiket { font-size: 11px; }
+}
+</style>
+<style>/*TUVAL-BOYUT*/ #sahne, canvas#sahne { width: 100% !important; height: 100% !important; display: block; }</style>
+<style>/*ULU-MOBIL*/
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+  header { flex-wrap: nowrap !important; } header > div:first-child { display: none !important; }
+  header > div { max-width: 100%; overflow-x: auto; }
+  footer { flex-wrap: nowrap !important; flex-direction: column; align-items: stretch !important; gap: 6px !important; }
+  footer > div { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; }
+  footer > div > * { flex: none; }
+  #sun-slider, #sun-slider + *, footer label { display: none !important; }
+  #info-card { left: .5rem !important; right: .5rem; width: auto !important; max-height: 45%; overflow: auto; }
+}
+</style>
 </head>
 <body class="relative w-full h-full overflow-hidden">
 <script>if (window.self !== window.top || /[?&]gomulu/.test(location.search)) document.documentElement.classList.add("gomulu");</script>
@@ -1489,10 +1523,11 @@
 
       // Convert spherical to Cartesian coordinates
       const sinPhi = Math.sin(camState.phi);
+      var _k = MOBIL_K();
       camera.position.set(
-        camState.target.x + camState.radius * sinPhi * Math.sin(camState.theta),
-        camState.target.y + camState.radius * Math.cos(camState.phi),
-        camState.target.z + camState.radius * sinPhi * Math.cos(camState.theta)
+        camState.target.x + camState.radius * _k * sinPhi * Math.sin(camState.theta),
+        camState.target.y + camState.radius * _k * Math.cos(camState.phi),
+        camState.target.z + camState.radius * _k * sinPhi * Math.cos(camState.theta)
       );
       camera.lookAt(camState.target);
 
@@ -1525,5 +1560,6 @@
       animate();
     };
   </script>
+<script>/*ULU-MOBIL*/ window.addEventListener('load', function () { var a = innerWidth / Math.max(1, innerHeight); if (a < 0.9 || innerWidth <= 760) { var k = document.getElementById('info-card'), b = document.getElementById('reopen-info-btn'); if (k && b) { k.classList.add('hidden'); b.classList.remove('hidden'); } } });</script>
 </body>
 </html>
