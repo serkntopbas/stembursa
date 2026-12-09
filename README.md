@@ -31,11 +31,11 @@ README.md, FOTOGRAF-REHBERI.md
 
 ## GitHub Pages'te yayımlama
 
-Pakette yaklaşık 340 dosya vardır (bunların 241'i `pdf` klasöründedir). GitHub web arayüzü bir yüklemede en çok 100 dosya kabul ettiği için yüklemeyi **dört adımda** yapın:
+Pakette yaklaşık 340 dosya vardır (bunların 241'i `pdf` klasöründedir). GitHub web arayüzü bir yüklemede en çok 100 dosya kabul eder ve büyük yüklemelerde hata verebilir. Bu yüzden PDF'ler ayrı verilen `Bursa-STEM-Atlasi-pdf-parcalar.zip` içinde beş küçük parçaya bölünmüştür (her biri yaklaşık 50 dosya, 10 MB'tan küçük):
 
 1. Deponuzda **Add file → Upload files** sayfasını açın. `index.html`, `README.md`, `FOTOGRAF-REHBERI.md` dosyalarını ve **`img`** ile **`modeller`** klasörlerini birlikte sürükleyip bırakın; "Commit changes" düğmesine basın.
-2. Ayrı verilen `Bursa-STEM-Atlasi-pdf-parcalar.zip` dosyasını açın. `1-genel-ve-okuloncesi` klasörünün içindeki **`pdf`** klasörünü sürükleyip bırakın ve "Commit changes" düğmesine basın.
-3. Aynı işlemi `2-ilkokul-ve-ortaokul` ve `3-lise` klasörlerinin içindeki **`pdf`** klasörleriyle ayrı ayrı yineleyin. Dosyalar deponuzdaki aynı `pdf/tr` klasöründe birleşir.
+2. `Bursa-STEM-Atlasi-pdf-parcalar.zip` dosyasını açın. `1-genel` klasörünün **içine** girin ve oradaki **`pdf`** klasörünü sürükleyip bırakın; yükleme listesi tamamlanınca "Commit changes" düğmesine basın.
+3. Aynı işlemi `2-okuloncesi`, `3-ilkokul`, `4-ortaokul` ve `5-lise` klasörlerinin içindeki **`pdf`** klasörleriyle sırayla, her seferinde ayrı bir "Commit changes" ile yineleyin. Dosyalar deponuzdaki aynı `pdf/tr` klasöründe birleşir.
 4. **Settings → Pages** bölümünde Source: "Deploy from a branch", Branch: `main`, klasör: `/ (root)` seçeneklerini seçip kaydedin.
 
 Dikkat: Klasörleri sürüklerken iç yapıyı koruyun (`img/model`, `pdf/tr`). Dosyanın adı tam olarak `index.html` olmalıdır; Türkçe klavyede yeniden adlandırırken "i" harfi noktasız "ı" olursa (`ındex.html`) site açılmaz.
